@@ -17,6 +17,8 @@ As regras de negócio, validações e integração com a API Fake serão desenvo
 
 ## 📌 Terceira Entrega — Aplicação Funcional (O Motor)
 
+- [📋 Mapa de IDs — Terceira Entrega](docs/mapa-ids-entrega-3.md)
+
 Nesta etapa, foram implementadas as funcionalidades da aplicação Ultra Legacy, integrando a interface responsiva desenvolvida na segunda entrega com JavaScript e APIs.
 
 ### Funcionalidades implementadas
