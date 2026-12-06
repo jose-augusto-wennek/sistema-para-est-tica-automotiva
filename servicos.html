@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Catálogo de serviços | Ultra Legacy</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Montserrat:wght@300;400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/stitch.css" rel="stylesheet"/>
+<link href="assets/css/materialize-selecionado.css" rel="stylesheet"/>
+<link href="assets/css/main.css" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary tela-stitch">
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.5)]">
+<div class="h-20 max-w-[1320px] mx-auto px-gutter flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<a class="flex items-center gap-3 transition-transform hover:opacity-90" data-path="inicio" href="index.html">
+<div class="p-1 rounded-full bg-surface-container-high">
+<img alt="Ultra Legacy Logo" class="w-8 h-8 rounded-full object-cover foto-adaptavel" decoding="async" loading="eager" sizes="2.5rem" src="assets/img/logo-large.webp" srcset="assets/img/logo-small.webp 8w, assets/img/logo-large.webp 15w"/></div>
+
+<div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface leading-none">Ultra Legacy</span><span class="font-label-sm text-label-sm tracking-widest text-primary uppercase">Estética Automotiva</span></div>
+</a>
+<div class="hidden xl:flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary/10 shadow-[0_0_12px_rgba(255,210,28,0.2)]"><span class="material-symbols-outlined text-secondary text-sm">grade</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">10% OFF Automático</span></div>
+</div>
+<nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-1 p-1 bg-surface-container-lowest/60 rounded-xl" data-active-classes="text-primary font-bold bg-surface-container-high rounded-lg">
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="inicio" href="index.html">Início</a>
+<a aria-current="page" class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="catalogo-de-servicos" href="servicos.html">Catálogo de Serviços</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="detalhes-do-servico" href="detalhes.html">Detalhes</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="novo-agendamento" href="agendamento.html">Novo Agendamento</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="meus-agendamentos" href="meus-agendamentos.html">Meus Agendamentos</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="minha-conta" href="minha-conta.html">Minha Conta</a></nav>
+<div class="flex items-center gap-space-sm">
+<a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface hover:text-primary hover:bg-surface-container-high transition-all" data-path="login" href="login.html">Entrar</a>
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md transition-all shadow-[0_0_20px_rgba(122,0,212,0.4)] hover:shadow-[0_0_24px_rgba(122,0,212,0.65)] hover:bg-primary-container/90 btn waves-effect cta-framework" data-path="novo-agendamento" href="agendamento.html">Agendar Serviço</a>
+<img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/40 ml-1 foto-adaptavel" decoding="async" loading="eager" sizes="2.5rem" src="assets/img/logo-large.webp" srcset="assets/img/logo-small.webp 8w, assets/img/logo-large.webp 15w"/></div>
+
+<a aria-label="Abrir menu" class="sidenav-trigger menu-trigger" data-target="menu-mobile" href="#menu-mobile">☰</a></div>
+</header>
+
+<main class="w-full pt-20 bg-background min-h-screen">
+<div class="flex flex-col w-full">
+<!-- Atmospheric Glow & Header Section -->
+<section class="relative w-full overflow-hidden bg-surface-container-lowest py-space-xl">
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-primary-container/20 rounded-full blur-[120px] pointer-events-none"></div>
+
+<div class="absolute top-10 right-10 w-64 h-64 bg-secondary/10 rounded-full blur-[90px] pointer-events-none"></div>
+
+<div class="max-w-[1320px] mx-auto px-gutter relative z-10">
+<!-- Breadcrumb & Telemetry Tag -->
+<div class="flex items-center gap-space-sm mb-4">
+<span class="font-label-sm text-label-sm tracking-widest text-primary uppercase bg-surface-container-high px-3 py-1 rounded-full">Laboratório Estético</span>
+<span class="font-label-sm text-label-sm text-outline">•</span>
+<span class="font-label-sm text-label-sm text-secondary tracking-wider uppercase">Certificação ISO 9001 Detailing</span>
+</div>
+
+<!-- Main Headline & Subtitle -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg mb-space-lg">
+<div class="max-w-3xl space-y-2">
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">
+            Serviços de <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container">Estética Automotiva</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Procedimentos laboratoriais de alta precisão em estúdio climatizado. Todos com 10% de desconto aplicado automaticamente.
+          </p>
+
+</div>
+
+<!-- Fidelity Banner Card -->
+<div class="flex items-center gap-4 p-4 rounded-xl bg-surface-container-high/60 backdrop-blur-md shadow-xl">
+<div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary shadow-[0_0_16px_rgba(255,210,28,0.3)]">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+
+<div>
+<div class="flex items-center gap-1">
+<span class="font-label-md text-label-md text-secondary uppercase font-bold tracking-wider">Desconto Vitalício</span>
+<span class="material-symbols-outlined text-secondary text-sm">verified</span>
+</div>
+
+<p class="font-body-sm text-body-sm text-on-surface-variant">10% OFF direto em faturas do catálogo</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Category Filter Navigation Bar -->
+<div class="flex flex-wrap items-center gap-2 p-2 rounded-xl bg-surface-container/90 backdrop-blur-md">
+<button class="filter-tab px-4 py-2.5 rounded-lg font-label-md text-label-md transition-all duration-200 bg-primary-container text-on-primary shadow-[0_0_16px_rgba(122,0,212,0.4)]" type="button">
+          Todos (6)
+        </button>
+<button class="filter-tab px-4 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-200" type="button">
+          Polimento &amp; Correção
+        </button>
+<button class="filter-tab px-4 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-200" type="button">
+          Higienização
+        </button>
+<button class="filter-tab px-4 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-200" type="button">
+          Proteção Cerâmica
+        </button>
+<button class="filter-tab px-4 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all duration-200" type="button">
+          Vidros &amp; Detalhes
+        </button>
+</div>
+
+</div>
+
+</section>
+
+<!-- Service Cards Section -->
+<section class="max-w-[1320px] mx-auto px-gutter py-space-xl w-full">
+<!-- Quick Specs Bar -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-space-lg">
+<div class="p-4 rounded-xl bg-surface-container-low flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">thermostat</span>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">Clima Controlado</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">22°C Constante</span>
+</div>
+
+</div>
+
+<div class="p-4 rounded-xl bg-surface-container-low flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-2xl">lightbulb</span>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">Inspeção Óptica</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">CRI 98+ LEDs</span>
+</div>
+
+</div>
+
+<div class="p-4 rounded-xl bg-surface-container-low flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">speed</span>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">Medição Verniz</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Micrometria Digital</span>
+</div>
+
+</div>
+
+<div class="p-4 rounded-xl bg-surface-container-low flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-2xl">verified_user</span>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">Garantia Ativa</span>
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Certificado Físico</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- 6 Catalog Grid Items -->
+<div class="row catalogo-grid" id="services-grid">
+<!-- 1. Lavagem Detalhada -->
+<div class="col s12 m6 l4 catalogo-col">
+<article class="service-card group flex flex-col justify-between rounded-xl bg-surface-container/80 backdrop-blur-md overflow-hidden shadow-xl hover:shadow-[0_0_24px_rgba(122,0,212,0.35)] transition-all duration-300" data-category="higienizacao vidros-detalhes">
+<div>
+<!-- Thumbnail Container -->
+<div class="relative w-full h-56 overflow-hidden bg-surface-container-highest">
+<img alt="Lavagem detalhada" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 foto-adaptavel" data-alt="Close up of a luxury black Porsche 911 being washed with thick snow foam at a sterile detailing studio, purple and white ambient neon ceiling lights reflected on wet paint surface, 8k resolution hyper realistic." decoding="async" loading="lazy" sizes="(max-width: 600px) 90vw, 35vw" src="assets/img/lavagem-large.webp" srcset="assets/img/lavagem-small.webp 121w, assets/img/lavagem-large.webp 243w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+
+<div class="absolute top-3 left-3 flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs text-primary">schedule</span>
+<span class="font-label-sm text-label-sm text-on-surface">3 Horas de Execução</span>
+</div>
+
+<div class="absolute top-3 right-3 flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container/90 shadow-[0_0_12px_rgba(255,210,28,0.3)]">
+<span class="material-symbols-outlined text-on-secondary-container text-xs" style="font-variation-settings: 'FILL' 1;">grade</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container uppercase font-bold">10% OFF</span>
+</div>
+
+</div>
+
+<!-- Body Content -->
+<div class="p-space-lg space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-primary">Protocolo 01 • Detalhamento</span>
+<span class="font-label-sm text-label-sm text-outline">pH 7.0 Neutro</span>
+</div>
+
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors">
+              Lavagem Detalhada
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+              Snow foam pH neutro, descontaminação ferrosa de lataria e caixas de roda com pincelamento cirúrgico em cada fresta e emblema.
+            </p>
+
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Descontaminação Ferrosa</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Pincelamento Interno/Externo</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- Pricing & Bottom CTAs -->
+<div class="p-space-lg pt-0">
+<div class="p-4 rounded-xl bg-surface-container-low mb-4 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline line-through">De R$ 120,00</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-secondary font-bold">R$ 108,00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">à vista</span>
+</div>
+
+</div>
+
+<div class="px-2.5 py-1 rounded bg-secondary/10 flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-secondary font-bold">Economize R$ 12</span>
+</div>
+
+</div>
+
+<div class="grid grid-cols-2 gap-2">
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-colors" data-path="detalhes-do-servico" href="detalhes.html">
+              Ver serviço
+            </a>
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary font-label-md text-label-md shadow-[0_0_16px_rgba(122,0,212,0.4)] transition-all" data-path="novo-agendamento" href="agendamento.html">
+              Agendar
+            </a>
+</div>
+
+</div>
+
+</article>
+</div>
+
+<!-- 2. Higienização Interna -->
+<div class="col s12 m6 l4 catalogo-col">
+<article class="service-card group flex flex-col justify-between rounded-xl bg-surface-container/80 backdrop-blur-md overflow-hidden shadow-xl hover:shadow-[0_0_24px_rgba(122,0,212,0.35)] transition-all duration-300" data-category="higienizacao">
+<div>
+<!-- Thumbnail Container -->
+<div class="relative w-full h-56 overflow-hidden bg-surface-container-highest">
+<img alt="Higienização interna" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 foto-adaptavel" data-alt="High tech automotive interior detailing shot, black leather sports car seats being sanitized with steam extraction machine, pristine matte clean leather finish, dramatic studio LED lighting with ultraviolet tint." decoding="async" loading="lazy" sizes="(max-width: 600px) 90vw, 35vw" src="assets/img/higiene-large.webp" srcset="assets/img/higiene-small.webp 120w, assets/img/higiene-large.webp 241w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+
+<div class="absolute top-3 left-3 flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs text-primary">schedule</span>
+<span class="font-label-sm text-label-sm text-on-surface">5 Horas de Execução</span>
+</div>
+
+<div class="absolute top-3 right-3 flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container/90 shadow-[0_0_12px_rgba(255,210,28,0.3)]">
+<span class="material-symbols-outlined text-on-secondary-container text-xs" style="font-variation-settings: 'FILL' 1;">grade</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container uppercase font-bold">10% OFF</span>
+</div>
+
+</div>
+
+<!-- Body Content -->
+<div class="p-space-lg space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-primary">Protocolo 02 • Sanitização</span>
+<span class="font-label-sm text-label-sm text-secondary">Oxi-Sanitização O3</span>
+</div>
+
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors">
+              Higienização Interna
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+              Higienização a vapor térmico em carpetes, bancos e couro fosco com sanitização profunda por gerador de gás ozônio O3.
+            </p>
+
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Elimina 99.9% Bactérias</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Hidratação Fosca de Couro</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- Pricing & Bottom CTAs -->
+<div class="p-space-lg pt-0">
+<div class="p-4 rounded-xl bg-surface-container-low mb-4 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline line-through">De R$ 180,00</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-secondary font-bold">R$ 162,00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">à vista</span>
+</div>
+
+</div>
+
+<div class="px-2.5 py-1 rounded bg-secondary/10 flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-secondary font-bold">Economize R$ 18</span>
+</div>
+
+</div>
+
+<div class="grid grid-cols-2 gap-2">
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-colors" data-path="detalhes-do-servico" href="detalhes.html">
+              Ver serviço
+            </a>
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary font-label-md text-label-md shadow-[0_0_16px_rgba(122,0,212,0.4)] transition-all" data-path="novo-agendamento" href="agendamento.html">
+              Agendar
+            </a>
+</div>
+
+</div>
+
+</article>
+</div>
+
+<!-- 3. Polimento Técnico -->
+<div class="col s12 m6 l4 catalogo-col">
+<article class="service-card group flex flex-col justify-between rounded-xl bg-surface-container/80 backdrop-blur-md overflow-hidden shadow-xl hover:shadow-[0_0_24px_rgba(122,0,212,0.35)] transition-all duration-300" data-category="polimento protecao">
+<div>
+<!-- Thumbnail Container -->
+<div class="relative w-full h-56 overflow-hidden bg-surface-container-highest">
+<img alt="Polimento técnico" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 foto-adaptavel" data-alt="Professional technician with safety glasses kneeling in bright clean detailing shop using a dual action rotary polisher machine on a black luxury sports car door with perfect mirror reflection, high contrast dramatic photography." decoding="async" loading="lazy" sizes="(max-width: 600px) 90vw, 35vw" src="assets/img/polimento-large.webp" srcset="assets/img/polimento-small.webp 120w, assets/img/polimento-large.webp 241w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+
+<div class="absolute top-3 left-3 flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs text-primary">schedule</span>
+<span class="font-label-sm text-label-sm text-on-surface">8 Horas de Execução</span>
+</div>
+
+<div class="absolute top-3 right-3 flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container/90 shadow-[0_0_12px_rgba(255,210,28,0.3)]">
+<span class="material-symbols-outlined text-on-secondary-container text-xs" style="font-variation-settings: 'FILL' 1;">grade</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container uppercase font-bold">10% OFF</span>
+</div>
+
+</div>
+
+<!-- Body Content -->
+<div class="p-space-lg space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-primary">Protocolo 03 • Correção Magna</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Mais Solicitado</span>
+</div>
+
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors">
+              Polimento Técnico
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+              Remoção de até 95% dos micro-riscos (swirls), restauração de cor com rota-orbital alemã e medição micrométrica de verniz.
+            </p>
+
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Corte, Refino &amp; Lustro</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Laudo de Espessura</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- Pricing & Bottom CTAs -->
+<div class="p-space-lg pt-0">
+<div class="p-4 rounded-xl bg-surface-container-low mb-4 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline line-through">De R$ 450,00</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-secondary font-bold">R$ 405,00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">à vista</span>
+</div>
+
+</div>
+
+<div class="px-2.5 py-1 rounded bg-secondary/10 flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-secondary font-bold">Economize R$ 45</span>
+</div>
+
+</div>
+
+<div class="grid grid-cols-2 gap-2">
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-colors" data-path="detalhes-do-servico" href="detalhes.html">
+              Ver serviço
+            </a>
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary font-label-md text-label-md shadow-[0_0_16px_rgba(122,0,212,0.4)] transition-all" data-path="novo-agendamento" href="agendamento.html">
+              Agendar
+            </a>
+</div>
+
+</div>
+
+</article>
+</div>
+
+<!-- 4. Cristalização de Vidros -->
+<div class="col s12 m6 l4 catalogo-col">
+<article class="service-card group flex flex-col justify-between rounded-xl bg-surface-container/80 backdrop-blur-md overflow-hidden shadow-xl hover:shadow-[0_0_24px_rgba(122,0,212,0.35)] transition-all duration-300" data-category="vidros-detalhes protecao">
+<div>
+<!-- Thumbnail Container -->
+<div class="relative w-full h-56 overflow-hidden bg-surface-container-highest">
+<img alt="Cristalização de vidros" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 foto-adaptavel" data-alt="Macro photography of ultra hydrophobic water beads rolling down a crystal clear car windshield in a high-tech garage booth, deep purple and amber reflections on glass, extreme detail." decoding="async" loading="lazy" sizes="(max-width: 600px) 90vw, 35vw" src="assets/img/vidros-large.webp" srcset="assets/img/vidros-small.webp 121w, assets/img/vidros-large.webp 243w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+
+<div class="absolute top-3 left-3 flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs text-primary">schedule</span>
+<span class="font-label-sm text-label-sm text-on-surface">2.5 Horas de Execução</span>
+</div>
+
+<div class="absolute top-3 right-3 flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container/90 shadow-[0_0_12px_rgba(255,210,28,0.3)]">
+<span class="material-symbols-outlined text-on-secondary-container text-xs" style="font-variation-settings: 'FILL' 1;">grade</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container uppercase font-bold">10% OFF</span>
+</div>
+
+</div>
+
+<!-- Body Content -->
+<div class="p-space-lg space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-primary">Protocolo 04 • Hidro-Repelência</span>
+<span class="font-label-sm text-label-sm text-outline">Duração 12 Meses</span>
+</div>
+
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors">
+              Cristalização de Vidros
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+              Repelência extrema de água em alta velocidade, visibilidade sob chuva intensa e proteção contra manchas ácidas e calcárias.
+            </p>
+
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Efeito Lótus</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Descontaminação Química de Vidro</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- Pricing & Bottom CTAs -->
+<div class="p-space-lg pt-0">
+<div class="p-4 rounded-xl bg-surface-container-low mb-4 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline line-through">De R$ 150,00</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-secondary font-bold">R$ 135,00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">à vista</span>
+</div>
+
+</div>
+
+<div class="px-2.5 py-1 rounded bg-secondary/10 flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-secondary font-bold">Economize R$ 15</span>
+</div>
+
+</div>
+
+<div class="grid grid-cols-2 gap-2">
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-colors" data-path="detalhes-do-servico" href="detalhes.html">
+              Ver serviço
+            </a>
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary font-label-md text-label-md shadow-[0_0_16px_rgba(122,0,212,0.4)] transition-all" data-path="novo-agendamento" href="agendamento.html">
+              Agendar
+            </a>
+</div>
+
+</div>
+
+</article>
+</div>
+
+<!-- 5. Restauração de Faróis -->
+<div class="col s12 m6 l4 catalogo-col">
+<article class="service-card group flex flex-col justify-between rounded-xl bg-surface-container/80 backdrop-blur-md overflow-hidden shadow-xl hover:shadow-[0_0_24px_rgba(122,0,212,0.35)] transition-all duration-300" data-category="vidros-detalhes polimento">
+<div>
+<!-- Thumbnail Container -->
+<div class="relative w-full h-56 overflow-hidden bg-surface-container-highest">
+<img alt="Restauração de faróis" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 foto-adaptavel" data-alt="High precision optical restoration of luxury automobile LED headlight, crystal clarity after stepped sanding and ultraviolet ceramic sealing, dark laboratory setting with sharp specular highlights." decoding="async" loading="lazy" sizes="(max-width: 600px) 90vw, 35vw" src="assets/img/farois-large.webp" srcset="assets/img/farois-small.webp 120w, assets/img/farois-large.webp 241w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+
+<div class="absolute top-3 left-3 flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs text-primary">schedule</span>
+<span class="font-label-sm text-label-sm text-on-surface">3 Horas de Execução</span>
+</div>
+
+<div class="absolute top-3 right-3 flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container/90 shadow-[0_0_12px_rgba(255,210,28,0.3)]">
+<span class="material-symbols-outlined text-on-secondary-container text-xs" style="font-variation-settings: 'FILL' 1;">grade</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container uppercase font-bold">10% OFF</span>
+</div>
+
+</div>
+
+<!-- Body Content -->
+<div class="p-space-lg space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-primary">Protocolo 05 • Óptica &amp; Segurança</span>
+<span class="font-label-sm text-label-sm text-outline">Proteção UV</span>
+</div>
+
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors">
+              Restauração de Faróis
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+              Lixamento técnico escalonado, polimento óptico e selamento cerâmico anti-amarelecimento contra raios solares UV.
+            </p>
+
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Lixamento Micro P1000-P3000</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Verniz / Coating UV</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- Pricing & Bottom CTAs -->
+<div class="p-space-lg pt-0">
+<div class="p-4 rounded-xl bg-surface-container-low mb-4 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline line-through">De R$ 180,00</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-secondary font-bold">R$ 162,00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">à vista</span>
+</div>
+
+</div>
+
+<div class="px-2.5 py-1 rounded bg-secondary/10 flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-secondary font-bold">Economize R$ 18</span>
+</div>
+
+</div>
+
+<div class="grid grid-cols-2 gap-2">
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-colors" data-path="detalhes-do-servico" href="detalhes.html">
+              Ver serviço
+            </a>
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary font-label-md text-label-md shadow-[0_0_16px_rgba(122,0,212,0.4)] transition-all" data-path="novo-agendamento" href="agendamento.html">
+              Agendar
+            </a>
+</div>
+
+</div>
+
+</article>
+</div>
+
+<!-- 6. Descontaminação de Pintura -->
+<div class="col s12 m6 l4 catalogo-col">
+<article class="service-card group flex flex-col justify-between rounded-xl bg-surface-container/80 backdrop-blur-md overflow-hidden shadow-xl hover:shadow-[0_0_24px_rgba(122,0,212,0.35)] transition-all duration-300" data-category="polimento protecao">
+<div>
+<!-- Thumbnail Container -->
+<div class="relative w-full h-56 overflow-hidden bg-surface-container-highest">
+<img alt="Descontaminação de pintura" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 foto-adaptavel" data-alt="Clay bar process on sleek metallic dark car surface, specialized synthetic lubricant sliding smoothly under technician gloved hand, clean and clinical lighting reflecting off polished car panel." decoding="async" loading="lazy" sizes="(max-width: 600px) 90vw, 35vw" src="assets/img/pintura-large.webp" srcset="assets/img/pintura-small.webp 120w, assets/img/pintura-large.webp 241w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+
+<div class="absolute top-3 left-3 flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm">
+<span class="material-symbols-outlined text-xs text-primary">schedule</span>
+<span class="font-label-sm text-label-sm text-on-surface">3.5 Horas de Execução</span>
+</div>
+
+<div class="absolute top-3 right-3 flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container/90 shadow-[0_0_12px_rgba(255,210,28,0.3)]">
+<span class="material-symbols-outlined text-on-secondary-container text-xs" style="font-variation-settings: 'FILL' 1;">grade</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container uppercase font-bold">10% OFF</span>
+</div>
+
+</div>
+
+<!-- Body Content -->
+<div class="p-space-lg space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-primary">Protocolo 06 • Purificação Físico-Química</span>
+<span class="font-label-sm text-label-sm text-outline">Clay Bar Macia</span>
+</div>
+
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors">
+              Descontaminação de Pintura
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+              Remoção profunda de pulverizações industriais, piche e seiva com clay bar ultrafina e lubrificante sintético de alto desprendimento.
+            </p>
+
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Toque Ultra Aveludado</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Pré-Tratamento Cerâmico</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- Pricing & Bottom CTAs -->
+<div class="p-space-lg pt-0">
+<div class="p-4 rounded-xl bg-surface-container-low mb-4 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline line-through">De R$ 250,00</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-secondary font-bold">R$ 225,00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">à vista</span>
+</div>
+
+</div>
+
+<div class="px-2.5 py-1 rounded bg-secondary/10 flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-secondary font-bold">Economize R$ 25</span>
+</div>
+
+</div>
+
+<div class="grid grid-cols-2 gap-2">
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-md text-label-md transition-colors" data-path="detalhes-do-servico" href="detalhes.html">
+              Ver serviço
+            </a>
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary font-label-md text-label-md shadow-[0_0_16px_rgba(122,0,212,0.4)] transition-all" data-path="novo-agendamento" href="agendamento.html">
+              Agendar
+            </a>
+</div>
+
+</div>
+
+</article>
+</div>
+
+</div>
+
+</section>
+
+<!-- Technical Guarantee & Paint Thickness Report Bento Card -->
+<section class="max-w-[1320px] mx-auto px-gutter pb-space-xl w-full">
+<div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-surface-container to-surface-container-low p-space-lg lg:p-space-xl shadow-2xl">
+<!-- Glow Accent -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-primary-container/15 rounded-full blur-[100px] pointer-events-none"></div>
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center relative z-10">
+<!-- Left Text & Standards -->
+<div class="lg:col-span-7 space-y-space-md">
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary/15 text-secondary font-label-sm text-label-sm font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">verified</span>
+              Protocolo Técnico Ultra Legacy
+            </span>
+<span class="font-label-sm text-label-sm text-outline">Padrão Alemão de Medição</span>
+</div>
+
+<h3 class="font-headline-lg text-headline-lg text-on-surface">
+            Garantia Estruturada &amp; Laudo de Espessura de Verniz
+          </h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+            Antes de qualquer intervenção de corte ou polimento, realizamos o mapeamento em 24 pontos da lataria com micrômetro por indução magnética e corrente parasita (F/NF). Seu veículo recebe um laudo físico e digital atestando a integridade original da pintura.
+          </p>
+
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+<div class="p-3.5 rounded-xl bg-surface-container-high/80">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold block">100 a 140µm</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Camada Original Segura</span>
+</div>
+
+<div class="p-3.5 rounded-xl bg-surface-container-high/80">
+<span class="font-headline-sm text-headline-sm text-primary font-bold block">Zero Hologramas</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Luz Hexagonal Inspeção</span>
+</div>
+
+<div class="p-3.5 rounded-xl bg-surface-container-high/80">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold block">Garantia 1 Ano</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Certificado com QR Code</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- Right Side Diagnostic Visualization & SVG Telemetry -->
+<div class="lg:col-span-5 p-space-md rounded-xl bg-surface-container-lowest/80 backdrop-blur-md shadow-xl flex flex-col justify-between">
+<div class="flex items-center justify-between pb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">analytics</span>
+<span class="font-label-md text-label-md text-on-surface font-bold uppercase">Telemetria de Verniz</span>
+</div>
+
+<span class="font-label-sm text-label-sm text-primary font-bold">STATUS: SEGURO</span>
+</div>
+
+<!-- Micro SVG Chart for Coating Thickness -->
+<div class="w-full py-4 flex items-center justify-center">
+<svg class="w-full h-28 text-primary overflow-visible" viewbox="0 0 340 120">
+<defs>
+<lineargradient id="purpleGrad" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="currentColor" stop-opacity="0.4"></stop>
+<stop offset="100%" stop-color="currentColor" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Safe Threshold Area -->
+<rect fill="rgba(255,210,28,0.06)" height="70" rx="4" width="340" x="0" y="20"></rect>
+<line opacity="0.4" stroke="#ffd21c" stroke-dasharray="4,4" stroke-width="1" x1="0" x2="340" y1="20" y2="20"></line>
+<text fill="#ffd21c" font-family="Inter" font-size="10" font-weight="600" x="5" y="16">LIMITE CRÍTICO VERNIZ (90µm)</text>
+<!-- Measurement Sparkline -->
+<path d="M 10 75 Q 50 45, 90 55 T 170 40 T 250 50 T 330 35 L 330 110 L 10 110 Z" fill="url(#purpleGrad)"></path>
+<path d="M 10 75 Q 50 45, 90 55 T 170 40 T 250 50 T 330 35" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Point markers -->
+<circle cx="90" cy="55" fill="#eedbff" r="4"></circle>
+<circle cx="170" cy="40" fill="#ffd21c" r="4"></circle>
+<circle cx="250" cy="50" fill="#eedbff" r="4"></circle>
+<circle cx="330" cy="35" fill="#7a00d4" r="5" stroke="#dcb8ff" stroke-width="2"></circle>
+</svg>
+</div>
+
+<div class="flex items-center justify-between pt-3 text-on-surface-variant font-label-sm text-label-sm">
+<span>Capô Dianteiro: 124 µm</span>
+<span>Teto: 118 µm</span>
+<span>Portas: 132 µm</span>
+</div>
+
+<div class="mt-4 pt-3 flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface">Precisa de avaliação do seu veículo?</span>
+<a class="px-4 py-2 rounded-lg bg-secondary text-on-secondary font-label-md text-label-md font-bold hover:brightness-105 transition-all shadow-[0_0_14px_rgba(255,210,28,0.3)]" data-path="novo-agendamento" href="agendamento.html">
+              Agendar Avaliação
+            </a>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Interactive Category Filter Logic -->
+
+</div>
+</main>
+
+<footer class="w-full bg-surface-container-lowest text-on-surface-variant mt-space-xl">
+<div class="max-w-[1320px] mx-auto px-gutter py-space-xl grid grid-cols-1 md:grid-cols-4 gap-space-lg">
+<div class="space-y-space-md md:col-span-1">
+<div class="flex items-center gap-2">
+<img alt="Ultra Legacy Logo" class="w-8 h-8 rounded-full object-cover foto-adaptavel" decoding="async" loading="eager" sizes="2.5rem" src="assets/img/logo-large.webp" srcset="assets/img/logo-small.webp 8w, assets/img/logo-large.webp 15w"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface">Ultra Legacy</span></div>
+
+<p class="font-body-sm text-body-sm text-on-surface-variant">Estética automotiva de alto padrão, vitrificação cerâmica e proteção veicular de alta performance.</p>
+
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary/10 shadow-[0_0_12px_rgba(255,210,28,0.2)]"><span class="material-symbols-outlined text-secondary text-sm">verified</span><span class="font-label-sm text-label-sm text-secondary uppercase">Fidelidade VIP Ativa</span></div>
+</div>
+
+<div class="space-y-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wider">Navegação</span>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="inicio" href="index.html">Início</a></li>
+
+<li class="list-none">
+<a aria-current="page" class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Catálogo de Serviços</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="novo-agendamento" href="agendamento.html">Novo Agendamento</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="meus-agendamentos" href="meus-agendamentos.html">Meus Agendamentos</a></li>
+</ul>
+</div>
+
+<div class="space-y-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wider">Serviços Premium</span>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li class="list-none">
+<a aria-current="page" class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Polimento Técnico &amp; Correção</a></li>
+
+<li class="list-none">
+<a aria-current="page" class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Vitrificação 9H Graphene</a></li>
+
+<li class="list-none">
+<a aria-current="page" class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">PPF Ultra Protection</a></li>
+
+<li class="list-none">
+<a aria-current="page" class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Higienização Detalhada</a></li>
+</ul>
+</div>
+
+<div class="space-y-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wider">Atendimento &amp; Conexão</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">São Paulo - SP • Atendimento Exclusivo com Hora Marcada</p>
+
+<div class="flex items-center gap-space-sm pt-2">
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">call</span></a>
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">mail</span></a>
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">location_on</span></a>
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">share</span></a></div>
+</div>
+</div>
+
+<div class="bg-surface-container-lowest/80 py-4">
+<div class="max-w-[1320px] mx-auto px-gutter flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm">
+<p>© 2026 Ultra Legacy Estética Automotiva. Todos os direitos reservados.</p>
+
+<div class="flex items-center gap-space-md">
+<a class="hover:text-primary transition-colors modal-trigger" href="#modal-info">Termos de Serviço</a>
+<a class="hover:text-primary transition-colors modal-trigger" href="#modal-info">Privacidade</a>
+<a class="hover:text-primary transition-colors modal-trigger" href="#modal-info">Garantia Cerâmica</a></div>
+</div>
+</div>
+</footer>
+
+<ul aria-label="Menu móvel" class="sidenav menu-mobile" id="menu-mobile">
+<li class="menu-titulo">ULTRA LEGACY</li>
+
+<li>
+<a href="index.html">Início</a></li>
+
+<li>
+<a aria-current="page" href="servicos.html">Catálogo de Serviços</a></li>
+
+<li>
+<a href="detalhes.html">Detalhes</a></li>
+
+<li>
+<a href="agendamento.html">Novo Agendamento</a></li>
+
+<li>
+<a href="meus-agendamentos.html">Meus Agendamentos</a></li>
+
+<li>
+<a href="minha-conta.html">Minha Conta</a></li>
+
+<li>
+<a href="login.html">Entrar</a></li>
+
+<li>
+<a href="cadastro.html">Cadastro</a></li>
+
+<li>
+<a href="sobre.html">Sobre</a></li>
+
+<li>
+<a href="faq.html">FAQ</a></li>
+</ul>
+
+<div class="modal modal-ultra" id="modal-info">
+<div class="modal-content">
+<h2>Ultra Legacy</h2>
+<p>Esta é a interface da Entrega 2. A função estará disponível na Entrega 3.</p>
+</div>
+
+<div class="modal-footer">
+<button class="btn modal-close waves-effect" type="button">Fechar</button></div>
+</div>
+
+<script>
+    function filterServices(category, triggerBtn) {
+      const cards = document.querySelectorAll('.service-card');
+      const tabs = document.querySelectorAll('.filter-tab');
+
+      // Update button styles
+      tabs.forEach(tab => {
+        tab.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-[0_0_16px_rgba(122,0,212,0.4)]');
+        tab.classList.add('text-on-surface-variant');
+      });
+
+      triggerBtn.classList.remove('text-on-surface-variant');
+      triggerBtn.classList.add('bg-primary-container', 'text-on-primary', 'shadow-[0_0_16px_rgba(122,0,212,0.4)]');
+
+      // Filter animation
+      cards.forEach(card => {
+        const categories = card.getAttribute('data-category');
+        if (category === 'all' || (categories && categories.includes(category))) {
+          card.style.display = 'flex';
+          card.style.opacity = '0';
+          setTimeout(() => {
+            card.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+          }, 20);
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+<script src="node_modules/materialize-css/dist/js/materialize.min.js"></script>
+<script src="assets/js/main.js"></script></body></html>

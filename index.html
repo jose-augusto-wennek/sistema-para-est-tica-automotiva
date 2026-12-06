@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Início | Ultra Legacy</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Montserrat:wght@300;400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/stitch.css" rel="stylesheet"/>
+<link href="assets/css/materialize-selecionado.css" rel="stylesheet"/>
+<link href="assets/css/main.css" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary tela-stitch">
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.5)]">
+<div class="h-20 max-w-[1320px] mx-auto px-gutter flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<a aria-current="page" class="flex items-center gap-3 transition-transform hover:opacity-90" data-path="inicio" href="index.html">
+<div class="p-1 rounded-full bg-surface-container-high">
+<img alt="Ultra Legacy Logo" class="w-8 h-8 rounded-full object-cover foto-adaptavel" decoding="async" loading="eager" sizes="2.5rem" src="assets/img/logo-large.webp" srcset="assets/img/logo-small.webp 8w, assets/img/logo-large.webp 15w"/></div>
+
+<div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface leading-none">Ultra Legacy</span><span class="font-label-sm text-label-sm tracking-widest text-primary uppercase">Estética Automotiva</span></div>
+</a>
+<div class="hidden xl:flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary/10 shadow-[0_0_12px_rgba(255,210,28,0.2)]"><span class="material-symbols-outlined text-secondary text-sm">grade</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">10% OFF Automático</span></div>
+</div>
+<nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-1 p-1 bg-surface-container-lowest/60 rounded-xl" data-active-classes="text-primary font-bold bg-surface-container-high rounded-lg">
+<a aria-current="page" class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="inicio" href="index.html">Início</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="catalogo-de-servicos" href="servicos.html">Catálogo de Serviços</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="detalhes-do-servico" href="detalhes.html">Detalhes</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="novo-agendamento" href="agendamento.html">Novo Agendamento</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="meus-agendamentos" href="meus-agendamentos.html">Meus Agendamentos</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="minha-conta" href="minha-conta.html">Minha Conta</a></nav>
+<div class="flex items-center gap-space-sm">
+<a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface hover:text-primary hover:bg-surface-container-high transition-all" data-path="login" href="login.html">Entrar</a>
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md transition-all shadow-[0_0_20px_rgba(122,0,212,0.4)] hover:shadow-[0_0_24px_rgba(122,0,212,0.65)] hover:bg-primary-container/90 btn waves-effect cta-framework" data-path="novo-agendamento" href="agendamento.html">Agendar Serviço</a>
+<img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/40 ml-1 foto-adaptavel" decoding="async" loading="eager" sizes="2.5rem" src="assets/img/logo-large.webp" srcset="assets/img/logo-small.webp 8w, assets/img/logo-large.webp 15w"/></div>
+
+<a aria-label="Abrir menu" class="sidenav-trigger menu-trigger" data-target="menu-mobile" href="#menu-mobile">☰</a></div>
+</header>
+
+<main class="w-full pt-20 bg-background min-h-screen">
+<div class="flex flex-col w-full">
+<!-- HERO SECTION WITH RETROFITTED LIGHTING & SUPERCAR BACKGROUND -->
+<section class="relative w-full overflow-hidden -mt-20 pt-24 pb-16 lg:pb-24">
+<!-- Background Image Scrim & Ambient Gradients -->
+<div class="absolute inset-0 z-0">
+<img alt="Ultra Legacy Detailing Studio" class="w-full h-full object-cover object-center filter brightness-[0.45] contrast-125 scale-105 transform motion-safe:animate-pulse foto-adaptavel" decoding="async" loading="eager" sizes="(max-width: 600px) 90vw, 35vw" src="assets/img/hero-large.webp" srcset="assets/img/hero-small.webp 142w, assets/img/hero-large.webp 284w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-transparent"></div>
+
+<div class="absolute inset-0 bg-gradient-to-r from-background via-surface-dim/80 to-transparent"></div>
+
+<!-- Radial violet glow accent -->
+<div class="absolute -top-32 left-1/4 w-[600px] h-[600px] bg-primary-container/20 rounded-full blur-[140px] pointer-events-none"></div>
+
+<div class="absolute bottom-10 right-10 w-[450px] h-[450px] bg-secondary/10 rounded-full blur-[160px] pointer-events-none"></div>
+
+</div>
+
+<div class="relative z-10 max-w-[1320px] mx-auto px-gutter pt-8 lg:pt-14">
+<!-- Breadcrumb / Status Overline Tag -->
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high/90 backdrop-blur-md shadow-lg shadow-black/40 mb-6">
+<span class="flex h-2 w-2 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+<span class="font-label-md text-label-md text-secondary tracking-widest uppercase font-semibold">Cabine Hi-Tech Operacional • Vagas Abertas</span>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+<!-- Text Column -->
+<div class="lg:col-span-8 space-y-6">
+<h1 class="font-headline-xl text-headline-xl lg:text-[56px] lg:leading-[64px] tracking-tight text-on-surface uppercase font-extrabold">
+            Seu carro merece um <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary-fixed-dim to-secondary">cuidado de outro nível.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+            Estética automotiva de alta precisão, vitrificação técnica 9H, polimento espelhado e higienização em cabine climatizada. Agende online e garanta 10% de desconto automático creditado no valor final sem burocracia.
+          </p>
+
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-4 pt-3">
+<a class="inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-gradient-to-r from-primary-container to-tertiary-container text-on-surface font-label-lg text-label-lg uppercase tracking-wider shadow-[0_0_30px_rgba(122,0,212,0.45)] hover:shadow-[0_0_40px_rgba(122,0,212,0.7)] hover:scale-[1.02] active:scale-95 transition-all" data-path="novo-agendamento" href="agendamento.html">
+<span class="material-symbols-outlined text-xl">calendar_today</span>
+<span>Agendar Serviço</span>
+</a>
+<a class="inline-flex items-center gap-2 px-7 py-4 rounded-xl bg-surface-container-high/80 hover:bg-surface-container-highest text-on-surface hover:text-primary font-label-lg text-label-lg uppercase tracking-wider backdrop-blur-md shadow-md transition-all" data-path="catalogo-de-servicos" href="servicos.html">
+<span class="material-symbols-outlined text-lg">view_list</span>
+<span>Conhecer Serviços</span>
+</a>
+</div>
+
+<!-- Authority Badges Quick Preview -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-8 max-w-3xl">
+<div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-surface-container/70 backdrop-blur-md shadow-md">
+<div class="p-2.5 rounded-lg bg-primary-container/20 text-primary">
+<span class="material-symbols-outlined text-2xl">verified</span>
+</div>
+
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface leading-tight">+1.400</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Veículos Tratados</span>
+</div>
+
+</div>
+
+<div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-surface-container/70 backdrop-blur-md shadow-md">
+<div class="p-2.5 rounded-lg bg-secondary/20 text-secondary">
+<span class="material-symbols-outlined text-2xl">percent</span>
+</div>
+
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-secondary leading-tight">10% OFF</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Direto no Checkout</span>
+</div>
+
+</div>
+
+<div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-surface-container/70 backdrop-blur-md shadow-md">
+<div class="p-2.5 rounded-lg bg-tertiary-container/20 text-tertiary">
+<span class="material-symbols-outlined text-2xl">shield</span>
+</div>
+
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface leading-tight">9H / Graphene</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Garantia Certificada</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Telemetry Floating Hub Card -->
+<div class="lg:col-span-4 relative">
+<div class="p-6 rounded-2xl bg-surface-container-high/90 backdrop-blur-xl shadow-2xl shadow-black/80 space-y-5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">workspace_premium</span>
+<span class="font-title-sm text-title-sm uppercase font-bold text-on-surface">Ultra Studio Lab</span>
+</div>
+
+<span class="px-2.5 py-0.5 rounded-full font-label-sm text-label-sm text-emerald-400 bg-emerald-500/10 uppercase tracking-wider">Online</span>
+</div>
+
+<div class="p-4 rounded-xl bg-surface-container-lowest/80 space-y-3">
+<div class="flex justify-between items-center text-xs">
+<span class="text-on-surface-variant font-label-md">Controle de Temperatura</span>
+<span class="font-mono text-primary font-bold">22.4°C Climatizada</span>
+</div>
+
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-primary to-primary-container h-full w-[88%] rounded-full"></div>
+
+</div>
+
+<div class="flex justify-between items-center text-xs pt-1">
+<span class="text-on-surface-variant font-label-md">Nível de Pureza do Ar (Hepa)</span>
+<span class="font-mono text-secondary font-bold">99.98% Estéril</span>
+</div>
+
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-secondary-fixed to-secondary-container h-full w-[99%] rounded-full"></div>
+
+</div>
+
+</div>
+
+<!-- Mini dynamic booking preview -->
+<div class="flex items-center justify-between gap-4 p-3 rounded-xl bg-primary-container/10">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-container/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">alarm_on</span>
+</div>
+
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Próximo Horário VIP</p>
+
+<p class="font-body-sm text-body-sm text-on-surface-variant">Amanhã às 09:30</p>
+
+</div>
+
+</div>
+
+<a class="px-3.5 py-1.5 rounded-lg bg-primary-container text-on-surface font-label-sm text-label-sm hover:brightness-110 uppercase tracking-wider transition-all" data-path="novo-agendamento" href="agendamento.html">
+                Reservar
+              </a>
+</div>
+
+<div class="flex items-center justify-center gap-1.5 pt-1 text-center">
+<span class="material-symbols-outlined text-secondary text-sm">stars</span>
+<span class="font-label-sm text-label-sm text-secondary">Protocolo Técnico com Registro em Certificado</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BANNER DE DESTAQUE DOURADO / REGRA DE OURO -->
+<section class="relative w-full max-w-[1320px] mx-auto px-gutter -mt-4 mb-16 z-20">
+<div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#ffe490]/15 via-secondary/10 to-[#edc200]/20 p-6 md:p-8 backdrop-blur-md shadow-xl shadow-black/50">
+<div class="absolute -right-10 -bottom-10 w-44 h-44 bg-secondary/15 rounded-full blur-3xl pointer-events-none"></div>
+
+<div class="flex flex-col md:flex-row items-center justify-between gap-6 relative z-10">
+<div class="flex items-start md:items-center gap-4">
+<div class="flex-shrink-0 w-14 h-14 rounded-2xl bg-gradient-to-tr from-[#ffe080] to-[#edc200] flex items-center justify-center text-[#231b00] shadow-[0_0_20px_rgba(255,224,128,0.4)]">
+<span class="material-symbols-outlined text-3xl font-bold">workspace_premium</span>
+</div>
+
+<div>
+<div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-secondary/20 mb-1">
+<span class="material-symbols-outlined text-secondary text-xs">auto_awesome</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-bold">Válido para Todos os Agendamentos</span>
+</div>
+
+<h2 class="font-headline-sm text-headline-sm text-secondary font-bold tracking-tight">
+              REGRA DE OURO ULTRA LEGACY: Desconto Fidelidade de 10% Aplicado Automaticamente
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl pt-1">
+              Sem necessidade de cupons complexos ou códigos promocionais. Ao selecionar qualquer serviço em nossa plataforma, o abatimento de 10% entra de forma instantânea e auditada no seu orçamento final.
+            </p>
+
+</div>
+
+</div>
+
+<a class="flex-shrink-0 inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-secondary text-on-secondary font-label-lg text-label-lg font-bold uppercase tracking-wider shadow-[0_0_20px_rgba(255,228,144,0.35)] hover:bg-secondary-fixed hover:scale-105 active:scale-95 transition-all" data-path="novo-agendamento" href="agendamento.html">
+<span class="material-symbols-outlined text-xl">bolt</span>
+<span>Aproveitar 10% OFF</span>
+</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVIÇOS EM DESTAQUE (3 CARDS COM ANTES/DEPOIS DE PREÇO) -->
+<section class="w-full max-w-[1320px] mx-auto px-gutter mb-24">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+<div>
+<div class="inline-flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-sm">tune</span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-semibold">Tratamentos Exclusivos</span>
+</div>
+
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight uppercase font-extrabold">
+          Serviços em Destaque
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant pt-1 max-w-xl">
+          Procedimentos executados por especialistas com produtos homologados internacionalmente e tolerância zero a imperfeições.
+        </p>
+
+</div>
+
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-primary hover:text-primary-fixed-dim transition-colors group" data-path="catalogo-de-servicos" href="servicos.html">
+<span>Explorar Catálogo Completo</span>
+<span class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+
+<!-- The 3 Highlight Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+<!-- Card 1: Lavagem Detalhada Técnica -->
+<div class="flex flex-col rounded-2xl bg-surface-container p-6 shadow-xl shadow-black/40 hover:-translate-y-1.5 transition-all duration-300 group">
+<div class="relative w-full h-52 rounded-xl overflow-hidden mb-6 bg-surface-container-lowest">
+<img alt="Lavagem detalhada" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 foto-adaptavel" data-alt="Close up of a luxury car being gently hand washed with specialized snow foam soap in a dark luxury detailing studio with bright LED overhead hexagonal lights." decoding="async" loading="lazy" sizes="(max-width: 600px) 90vw, 35vw" src="assets/img/lavagem-home-large.webp" srcset="assets/img/lavagem-home-small.webp 64w, assets/img/lavagem-home-large.webp 128w"/>
+<!-- Discount Pill Badge Top-Right -->
+<div class="absolute top-3 right-3 flex items-center gap-1 px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-md text-label-md font-bold shadow-lg shadow-black/60">
+<span class="material-symbols-outlined text-sm">stars</span>
+<span>10% OFF</span>
+</div>
+
+<!-- Category Pill Top-Left -->
+<div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-on-surface font-label-sm text-label-sm uppercase tracking-wider">
+            Manutenção &amp; Estética
+          </div>
+
+</div>
+
+<div class="flex-1 flex flex-col justify-between space-y-4">
+<div>
+<div class="flex items-center gap-1.5 text-secondary text-sm mb-1.5">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">(4.9/5 • 420 reviews)</span>
+</div>
+
+<h3 class="font-title-md text-title-md font-bold text-on-surface uppercase tracking-wide">
+              Lavagem Detalhada Técnica
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-2 leading-relaxed">
+              Snow foam de pH neutro, descontaminação de pintura com clay bar, pincelamento minucioso de emblemas, caixas de roda e secagem por ar aquecido sem contato mecânico abrasivo.
+            </p>
+
+<ul class="pt-3 space-y-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span>Descontaminação ferrosa de rodas</span>
+</li>
+
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span>Condicionamento protetivo de plásticos</span>
+</li>
+
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">schedule</span>
+<span>Tempo de execução: ~2h30</span>
+</li>
+
+</ul>
+
+</div>
+
+<div class="pt-4 mt-auto">
+<div class="flex items-baseline gap-2 mb-3">
+<span class="font-body-md text-body-md line-through text-outline">R$ 120,00</span>
+<span class="font-headline-md text-headline-md text-secondary font-extrabold">R$ 108,00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">com fidelidade</span>
+</div>
+
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-primary-container hover:bg-primary-container/90 text-on-surface font-label-lg text-label-lg uppercase tracking-wider shadow-[0_0_20px_rgba(122,0,212,0.35)] transition-all" data-path="novo-agendamento" href="agendamento.html">
+<span class="material-symbols-outlined text-base">calendar_add_on</span>
+<span>Agendar</span>
+</a>
+</div>
+
+</div>
+
+</div>
+
+<!-- Card 2: Polimento Técnico Espelhado (Featured Center) -->
+<div class="flex flex-col rounded-2xl bg-surface-container-high p-6 shadow-2xl shadow-primary-container/10 -translate-y-2 relative group">
+<!-- Glow top edge accent -->
+<div class="absolute -top-1 left-10 right-10 h-1 bg-gradient-to-r from-transparent via-primary to-transparent rounded-full"></div>
+
+<div class="relative w-full h-52 rounded-xl overflow-hidden mb-6 bg-surface-container-lowest">
+<img alt="Polimento técnico" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 foto-adaptavel" data-alt="High precision machine rotary polisher working on the glossy deep black hood of a sports car under sharp geometric ceiling detailing lights, removing swirl marks and micro scratches." decoding="async" loading="lazy" sizes="(max-width: 600px) 90vw, 35vw" src="assets/img/polimento-home-large.webp" srcset="assets/img/polimento-home-small.webp 65w, assets/img/polimento-home-large.webp 131w"/>
+<div class="absolute top-3 right-3 flex items-center gap-1 px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-md text-label-md font-bold shadow-lg shadow-black/60">
+<span class="material-symbols-outlined text-sm">stars</span>
+<span>10% OFF</span>
+</div>
+
+<div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container text-on-surface font-label-sm text-label-sm uppercase tracking-wider font-bold">
+            Mais Procurado
+          </div>
+
+</div>
+
+<div class="flex-1 flex flex-col justify-between space-y-4">
+<div>
+<div class="flex items-center gap-1.5 text-secondary text-sm mb-1.5">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">(5.0/5 • 680 reviews)</span>
+</div>
+
+<h3 class="font-title-md text-title-md font-bold text-on-surface uppercase tracking-wide">
+              Polimento Técnico Espelhado
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-2 leading-relaxed">
+              Correção de 95% das micro imperfeições, hologramas e swirls com medidor de micragem eletrostático. Acabamento óptico vitrificado com selante sintético de alto brilho reflexivo.
+            </p>
+
+<ul class="pt-3 space-y-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span>Corte, refino e lustro profissional</span>
+</li>
+
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span>Inspeção com luz ultravioleta e microcâmera</span>
+</li>
+
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">schedule</span>
+<span>Tempo de execução: ~6h00</span>
+</li>
+
+</ul>
+
+</div>
+
+<div class="pt-4 mt-auto">
+<div class="flex items-baseline gap-2 mb-3">
+<span class="font-body-md text-body-md line-through text-outline">R$ 450,00</span>
+<span class="font-headline-md text-headline-md text-secondary font-extrabold">R$ 405,00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">com fidelidade</span>
+</div>
+
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-r from-primary-container to-tertiary-container hover:brightness-110 text-on-surface font-label-lg text-label-lg uppercase tracking-wider shadow-[0_0_25px_rgba(122,0,212,0.5)] transition-all" data-path="novo-agendamento" href="agendamento.html">
+<span class="material-symbols-outlined text-base">calendar_add_on</span>
+<span>Agendar</span>
+</a>
+</div>
+
+</div>
+
+</div>
+
+<!-- Card 3: Higienização Interna & Oxi -->
+<div class="flex flex-col rounded-2xl bg-surface-container p-6 shadow-xl shadow-black/40 hover:-translate-y-1.5 transition-all duration-300 group">
+<div class="relative w-full h-52 rounded-xl overflow-hidden mb-6 bg-surface-container-lowest">
+<img alt="Higienização interna" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 foto-adaptavel" data-alt="Pristine interior of a luxury sports car featuring ventilated leather seats, carbon fiber dash, and illuminated ambient purple interior detailing undergoing deep steam extraction cleaning." decoding="async" loading="lazy" sizes="(max-width: 600px) 90vw, 35vw" src="assets/img/higiene-home-large.webp" srcset="assets/img/higiene-home-small.webp 67w, assets/img/higiene-home-large.webp 134w"/>
+<div class="absolute top-3 right-3 flex items-center gap-1 px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-md text-label-md font-bold shadow-lg shadow-black/60">
+<span class="material-symbols-outlined text-sm">stars</span>
+<span>10% OFF</span>
+</div>
+
+<div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md text-on-surface font-label-sm text-label-sm uppercase tracking-wider">
+            Cabine &amp; Saúde
+          </div>
+
+</div>
+
+<div class="flex-1 flex flex-col justify-between space-y-4">
+<div>
+<div class="flex items-center gap-1.5 text-secondary text-sm mb-1.5">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">(4.9/5 • 310 reviews)</span>
+</div>
+
+<h3 class="font-title-md text-title-md font-bold text-on-surface uppercase tracking-wide">
+              Higienização Interna &amp; Oxi
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-2 leading-relaxed">
+              Higienização bactericida a vapor 140°C em bancos de couro ou tecido, teto e carpetes. Inclui ciclo completo de sanitização por ozônio (O3) para eliminação de fungos e odores.
+            </p>
+
+<ul class="pt-3 space-y-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span>Hidratação e nutrição de couros nobres</span>
+</li>
+
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span>Oxi-sanitização hospitalar certificada</span>
+</li>
+
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">schedule</span>
+<span>Tempo de execução: ~3h30</span>
+</li>
+
+</ul>
+
+</div>
+
+<div class="pt-4 mt-auto">
+<div class="flex items-baseline gap-2 mb-3">
+<span class="font-body-md text-body-md line-through text-outline">R$ 180,00</span>
+<span class="font-headline-md text-headline-md text-secondary font-extrabold">R$ 162,00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">com fidelidade</span>
+</div>
+
+<a class="w-full inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-primary-container hover:bg-primary-container/90 text-on-surface font-label-lg text-label-lg uppercase tracking-wider shadow-[0_0_20px_rgba(122,0,212,0.35)] transition-all" data-path="novo-agendamento" href="agendamento.html">
+<span class="material-symbols-outlined text-base">calendar_add_on</span>
+<span>Agendar</span>
+</a>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SEÇÃO 'COMO FUNCIONA SEU AGENDAMENTO' (4 PASSOS NUMERADOS) -->
+<section class="w-full bg-surface-container-low py-20 relative overflow-hidden">
+<div class="max-w-[1320px] mx-auto px-gutter relative z-10">
+<div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-container/20 text-primary">
+<span class="material-symbols-outlined text-sm">route</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest font-semibold">Fluxo Sem Burocracia</span>
+</div>
+
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase font-extrabold tracking-tight">
+          Como Funciona Seu Agendamento
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Agendamento rápido em menos de 2 minutos. Receba confirmação instantânea no seu WhatsApp com lembretes automáticos e telemetria de status.
+        </p>
+
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+<!-- Passo 1 -->
+<div class="relative p-6 rounded-2xl bg-surface-container shadow-lg flex flex-col justify-between group hover:bg-surface-container-high transition-colors">
+<div>
+<div class="flex items-center justify-between mb-6">
+<span class="font-headline-lg text-headline-lg font-extrabold text-primary/40 group-hover:text-primary transition-colors">01</span>
+<div class="w-12 h-12 rounded-xl bg-primary-container/20 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-all">
+<span class="material-symbols-outlined text-2xl">directions_car</span>
+</div>
+
+</div>
+
+<h3 class="font-title-md text-title-md font-bold text-on-surface mb-2">
+              Escolha o Serviço e Veículo
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Selecione o pacote desejado para o porte do seu veículo (Hatch, Sedan, SUV ou Superesportivo) com total transparência.
+            </p>
+
+</div>
+
+<div class="pt-6">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Passo Inicial</span>
+</div>
+
+</div>
+
+<!-- Passo 2 -->
+<div class="relative p-6 rounded-2xl bg-surface-container shadow-lg flex flex-col justify-between group hover:bg-surface-container-high transition-colors">
+<div>
+<div class="flex items-center justify-between mb-6">
+<span class="font-headline-lg text-headline-lg font-extrabold text-primary/40 group-hover:text-primary transition-colors">02</span>
+<div class="w-12 h-12 rounded-xl bg-primary-container/20 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-all">
+<span class="material-symbols-outlined text-2xl">event_available</span>
+</div>
+
+</div>
+
+<h3 class="font-title-md text-title-md font-bold text-on-surface mb-2">
+              Defina o Dia e Horário
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Acesse nossa agenda em tempo real e selecione o horário ideal na nossa cabine climatizada sem filas de espera.
+            </p>
+
+</div>
+
+<div class="pt-6">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Disponibilidade Real</span>
+</div>
+
+</div>
+
+<!-- Passo 3 -->
+<div class="relative p-6 rounded-2xl bg-surface-container shadow-lg flex flex-col justify-between group hover:bg-surface-container-high transition-colors">
+<div>
+<div class="flex items-center justify-between mb-6">
+<span class="font-headline-lg text-headline-lg font-extrabold text-secondary/40 group-hover:text-secondary transition-colors">03</span>
+<div class="w-12 h-12 rounded-xl bg-secondary/20 flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-all">
+<span class="material-symbols-outlined text-2xl">loyalty</span>
+</div>
+
+</div>
+
+<h3 class="font-title-md text-title-md font-bold text-on-surface mb-2">
+              10% de Fidelidade Aplicado
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              O sistema calcula automaticamente o valor com 10% de desconto. Você visualiza a economia exata antes de confirmar.
+            </p>
+
+</div>
+
+<div class="pt-6">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Regra de Ouro</span>
+</div>
+
+</div>
+
+<!-- Passo 4 -->
+<div class="relative p-6 rounded-2xl bg-surface-container shadow-lg flex flex-col justify-between group hover:bg-surface-container-high transition-colors">
+<div>
+<div class="flex items-center justify-between mb-6">
+<span class="font-headline-lg text-headline-lg font-extrabold text-primary/40 group-hover:text-primary transition-colors">04</span>
+<div class="w-12 h-12 rounded-xl bg-primary-container/20 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-all">
+<span class="material-symbols-outlined text-2xl">mark_chat_read</span>
+</div>
+
+</div>
+
+<h3 class="font-title-md text-title-md font-bold text-on-surface mb-2">
+              Check-in VIP na Cabine
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Traga seu veículo ou agende nosso serviço de leva-e-traz fechado com plataforma segura. Acompanhe pelo painel.
+            </p>
+
+</div>
+
+<div class="pt-6">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Execução Premium</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- Action call below steps -->
+<div class="mt-12 text-center">
+<a class="inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-primary-container hover:bg-primary-container/90 text-on-surface font-label-lg text-label-lg uppercase tracking-wider shadow-[0_0_30px_rgba(122,0,212,0.4)] transition-all" data-path="novo-agendamento" href="agendamento.html">
+<span class="material-symbols-outlined">schedule</span>
+<span>Iniciar Agendamento em 4 Passos</span>
+</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- GARANTIAS, LAUDO TÉCNICO & CERTIFICAÇÕES -->
+<section class="w-full max-w-[1320px] mx-auto px-gutter py-20">
+<div class="p-8 lg:p-12 rounded-3xl bg-surface-container/60 backdrop-blur-xl shadow-2xl relative overflow-hidden">
+<!-- Ambient light blobs -->
+<div class="absolute -top-24 -left-24 w-80 h-80 bg-primary-container/20 rounded-full blur-[100px] pointer-events-none"></div>
+
+<div class="absolute -bottom-24 -right-24 w-80 h-80 bg-secondary/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
+<div class="lg:col-span-7 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/15 text-secondary">
+<span class="material-symbols-outlined text-sm">verified_user</span>
+<span class="font-label-sm text-label-sm uppercase font-bold tracking-wider">Qualidade e Credibilidade Garantida</span>
+</div>
+
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase font-extrabold tracking-tight">
+            Padrão Cirúrgico de Detalhamento Automotivo
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Na Ultra Legacy, cada veículo é tratado como uma obra de arte da engenharia. Nossa cabine foi desenvolvida com iluminação hexagonal de espectro solar (CRI 98+) para detectar até o menor defeito óptico que olhos comuns não veem.
+          </p>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+<div class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-high/60">
+<span class="material-symbols-outlined text-secondary text-2xl">verified</span>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface">Certificação Gtechniq &amp; CarPro</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Profissionais homologados pelas maiores marcas globais.</p>
+
+</div>
+
+</div>
+
+<div class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-high/60">
+<span class="material-symbols-outlined text-primary text-2xl">security</span>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface">Seguro Integral Allianz</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Seu patrimônio 100% coberto durante toda a estadia.</p>
+
+</div>
+
+</div>
+
+<div class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-high/60">
+<span class="material-symbols-outlined text-primary text-2xl">article</span>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface">Laudo de Espessura de Verniz</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Medição de micragem antes e depois do polimento.</p>
+
+</div>
+
+</div>
+
+<div class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-high/60">
+<span class="material-symbols-outlined text-secondary text-2xl">star_half</span>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface">Garantia Cerâmica de até 5 Anos</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Certificado físico e digital com revisões agendadas.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="lg:col-span-5 flex flex-col justify-center">
+<div class="p-6 rounded-2xl bg-surface-container-lowest/90 backdrop-blur-md shadow-2xl space-y-6">
+<div class="flex items-center justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Índice de Satisfação</p>
+
+<p class="font-headline-md text-headline-md text-on-surface font-extrabold">99.8% Aprovado</p>
+
+</div>
+
+<div class="w-14 h-14 rounded-full bg-secondary/15 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl">military_tech</span>
+</div>
+
+</div>
+
+<!-- Inline SVG Gauge Chart for Visual Richness -->
+<div class="flex flex-col items-center py-2">
+<svg class="w-48 h-28 overflow-visible" viewbox="0 0 100 55">
+<path d="M 10 50 A 40 40 0 0 1 90 50" fill="none" stroke="#2a2a2d" stroke-linecap="round" stroke-width="8"></path>
+<path d="M 10 50 A 40 40 0 0 1 88 43" fill="none" stroke="url(#purpleGoldGradient)" stroke-linecap="round" stroke-width="8"></path>
+<defs>
+<lineargradient id="purpleGoldGradient" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#7a00d4"></stop>
+<stop offset="70%" stop-color="#dcb8ff"></stop>
+<stop offset="100%" stop-color="#ffe490"></stop>
+</lineargradient>
+</defs>
+<text fill="#e5e1e6" font-family="Montserrat" font-size="12" font-weight="bold" text-anchor="middle" x="50" y="44">9.9 / 10</text>
+<text fill="#988ca0" font-family="Inter" font-size="5" text-anchor="middle" x="50" y="52">NPS AUDITADO</text>
+</svg>
+</div>
+
+<div class="p-4 rounded-xl bg-surface-container space-y-2">
+<div class="flex items-center justify-between text-xs">
+<span class="text-on-surface-variant">Proteções 9H Ativas</span>
+<span class="font-bold text-on-surface">842 Veículos</span>
+</div>
+
+<div class="flex items-center justify-between text-xs">
+<span class="text-on-surface-variant">Tempo Médio de Atendimento</span>
+<span class="font-bold text-secondary">Pontualidade 100%</span>
+</div>
+
+<div class="flex items-center justify-between text-xs">
+<span class="text-on-surface-variant">Desconto Fidelidade Concedido</span>
+<span class="font-bold text-secondary">R$ 142.000+ em 2025</span>
+</div>
+
+</div>
+
+<a class="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-xl bg-secondary hover:bg-secondary-fixed text-on-secondary font-label-lg text-label-lg font-bold uppercase tracking-wider shadow-[0_0_20px_rgba(255,228,144,0.3)] transition-all" data-path="novo-agendamento" href="agendamento.html">
+<span class="material-symbols-outlined text-lg">verified</span>
+<span>Garantir Vaga com 10% OFF</span>
+</a>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- QUICK FAQ & FINAL CALL TO ACTION -->
+<section class="w-full max-w-[1320px] mx-auto px-gutter mb-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-5 space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-container/20 text-primary">
+<span class="material-symbols-outlined text-sm">help</span>
+<span class="font-label-sm text-label-sm uppercase font-bold tracking-wider">Dúvidas Frequentes</span>
+</div>
+
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase font-extrabold">
+          Tudo o que você precisa saber antes de agendar
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Nossa política é clara e transparente. Não cobramos taxas ocultas e o valor exibido no momento do agendamento é o preço final.
+        </p>
+
+<div class="pt-2">
+<div class="p-4 rounded-xl bg-surface-container flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary text-3xl">chat</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Prefere falar por WhatsApp?</p>
+
+<p class="font-body-sm text-body-sm text-on-surface-variant">Nossos consultores técnicos atendem em tempo real.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="lg:col-span-7 space-y-3">
+<!-- Accordion Item 1 -->
+<details class="group rounded-xl bg-surface-container p-4 [&amp;_summary::-webkit-details-marker]:none cursor-pointer">
+<summary class="flex items-center justify-between font-title-sm text-title-sm text-on-surface font-semibold list-none">
+<span>Como é validado o desconto de 10% de Fidelidade?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            O desconto de 10% é uma Regra de Ouro automática da Ultra Legacy. Ao selecionar seu serviço em nosso formulário ou catálogo, o valor já é ajustado no resumo do pedido sem que você precise digitar nenhum código.
+          </p>
+
+</details>
+<!-- Accordion Item 2 -->
+<details class="group rounded-xl bg-surface-container p-4 [&amp;_summary::-webkit-details-marker]:none cursor-pointer">
+<summary class="flex items-center justify-between font-title-sm text-title-sm text-on-surface font-semibold list-none">
+<span>Quanto tempo demora a aplicação de uma Vitrificação Cerâmica?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Geralmente recomendamos entre 24h a 48h. Esse período inclui a correção prévia de verniz, desengorduramento estéril, cura infravermelha em cabine climatizada e inspeção com luz solar simulada.
+          </p>
+
+</details>
+<!-- Accordion Item 3 -->
+<details class="group rounded-xl bg-surface-container p-4 [&amp;_summary::-webkit-details-marker]:none cursor-pointer">
+<summary class="flex items-center justify-between font-title-sm text-title-sm text-on-surface font-semibold list-none">
+<span>Vocês atendem carros com envelopamento ou PPF?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Sim! Dispomos de produtos químicos especializados para películas de poliuretano (PPF) e vinil automotivo, com selantes cerâmicos específicos que evitam o ressecamento precoce ou manchas provocadas pelo sol.
+          </p>
+
+</details>
+<!-- Accordion Item 4 -->
+<details class="group rounded-xl bg-surface-container p-4 [&amp;_summary::-webkit-details-marker]:none cursor-pointer">
+<summary class="flex items-center justify-between font-title-sm text-title-sm text-on-surface font-semibold list-none">
+<span>Como posso cancelar ou reagendar meu horário?</span>
+<span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="mt-3 font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Diretamente pela aba "Meus Agendamentos" da plataforma com até 6 horas de antecedência, de forma 100% digital e sem penalidades.
+          </p>
+
+</details>
+</div>
+
+</div>
+
+</section>
+
+</div>
+</main>
+
+<footer class="w-full bg-surface-container-lowest text-on-surface-variant mt-space-xl">
+<div class="max-w-[1320px] mx-auto px-gutter py-space-xl grid grid-cols-1 md:grid-cols-4 gap-space-lg">
+<div class="space-y-space-md md:col-span-1">
+<div class="flex items-center gap-2">
+<img alt="Ultra Legacy Logo" class="w-8 h-8 rounded-full object-cover foto-adaptavel" decoding="async" loading="eager" sizes="2.5rem" src="assets/img/logo-large.webp" srcset="assets/img/logo-small.webp 8w, assets/img/logo-large.webp 15w"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface">Ultra Legacy</span></div>
+
+<p class="font-body-sm text-body-sm text-on-surface-variant">Estética automotiva de alto padrão, vitrificação cerâmica e proteção veicular de alta performance.</p>
+
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary/10 shadow-[0_0_12px_rgba(255,210,28,0.2)]"><span class="material-symbols-outlined text-secondary text-sm">verified</span><span class="font-label-sm text-label-sm text-secondary uppercase">Fidelidade VIP Ativa</span></div>
+</div>
+
+<div class="space-y-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wider">Navegação</span>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li class="list-none">
+<a aria-current="page" class="hover:text-primary transition-colors" data-path="inicio" href="index.html">Início</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Catálogo de Serviços</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="novo-agendamento" href="agendamento.html">Novo Agendamento</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="meus-agendamentos" href="meus-agendamentos.html">Meus Agendamentos</a></li>
+</ul>
+</div>
+
+<div class="space-y-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wider">Serviços Premium</span>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Polimento Técnico &amp; Correção</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Vitrificação 9H Graphene</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">PPF Ultra Protection</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Higienização Detalhada</a></li>
+</ul>
+</div>
+
+<div class="space-y-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wider">Atendimento &amp; Conexão</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">São Paulo - SP • Atendimento Exclusivo com Hora Marcada</p>
+
+<div class="flex items-center gap-space-sm pt-2">
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">call</span></a>
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">mail</span></a>
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">location_on</span></a>
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">share</span></a></div>
+</div>
+</div>
+
+<div class="bg-surface-container-lowest/80 py-4">
+<div class="max-w-[1320px] mx-auto px-gutter flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm">
+<p>© 2026 Ultra Legacy Estética Automotiva. Todos os direitos reservados.</p>
+
+<div class="flex items-center gap-space-md">
+<a class="hover:text-primary transition-colors modal-trigger" href="#modal-info">Termos de Serviço</a>
+<a class="hover:text-primary transition-colors modal-trigger" href="#modal-info">Privacidade</a>
+<a class="hover:text-primary transition-colors modal-trigger" href="#modal-info">Garantia Cerâmica</a></div>
+</div>
+</div>
+</footer>
+
+<ul aria-label="Menu móvel" class="sidenav menu-mobile" id="menu-mobile">
+<li class="menu-titulo">ULTRA LEGACY</li>
+
+<li>
+<a aria-current="page" href="index.html">Início</a></li>
+
+<li>
+<a href="servicos.html">Catálogo de Serviços</a></li>
+
+<li>
+<a href="detalhes.html">Detalhes</a></li>
+
+<li>
+<a href="agendamento.html">Novo Agendamento</a></li>
+
+<li>
+<a href="meus-agendamentos.html">Meus Agendamentos</a></li>
+
+<li>
+<a href="minha-conta.html">Minha Conta</a></li>
+
+<li>
+<a href="login.html">Entrar</a></li>
+
+<li>
+<a href="cadastro.html">Cadastro</a></li>
+
+<li>
+<a href="sobre.html">Sobre</a></li>
+
+<li>
+<a href="faq.html">FAQ</a></li>
+</ul>
+
+<div class="modal modal-ultra" id="modal-info">
+<div class="modal-content">
+<h2>Ultra Legacy</h2>
+<p>Esta é a interface da Entrega 2. A função estará disponível na Entrega 3.</p>
+</div>
+
+<div class="modal-footer">
+<button class="btn modal-close waves-effect" type="button">Fechar</button></div>
+</div>
+
+<script src="node_modules/materialize-css/dist/js/materialize.min.js"></script>
+<script src="assets/js/main.js"></script></body></html>

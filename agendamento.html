@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Configurar Agendamento do Seu Veículo | Ultra Legacy</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Montserrat:wght@300;400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/stitch.css" rel="stylesheet"/>
+<link href="assets/css/materialize-selecionado.css" rel="stylesheet"/>
+<link href="assets/css/main.css" rel="stylesheet"/></head><body class="min-h-screen bg-[#08080A] text-gray-100 flex flex-col antialiased tela-fluxo">
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.5)]">
+<div class="h-20 max-w-[1320px] mx-auto px-gutter flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<a class="flex items-center gap-3 transition-transform hover:opacity-90" data-path="inicio" href="index.html">
+<div class="p-1 rounded-full bg-surface-container-high">
+<img alt="Ultra Legacy Logo" class="w-8 h-8 rounded-full object-cover foto-adaptavel" decoding="async" loading="eager" sizes="2.5rem" src="assets/img/logo-large.webp" srcset="assets/img/logo-small.webp 8w, assets/img/logo-large.webp 15w"/></div>
+
+<div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface leading-none">Ultra Legacy</span><span class="font-label-sm text-label-sm tracking-widest text-primary uppercase">Estética Automotiva</span></div>
+</a>
+<div class="hidden xl:flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary/10 shadow-[0_0_12px_rgba(255,210,28,0.2)]"><span class="material-symbols-outlined text-secondary text-sm">grade</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">10% OFF Automático</span></div>
+</div>
+<nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-1 p-1 bg-surface-container-lowest/60 rounded-xl" data-active-classes="text-primary font-bold bg-surface-container-high rounded-lg">
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="inicio" href="index.html">Início</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="catalogo-de-servicos" href="servicos.html">Catálogo de Serviços</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="detalhes-do-servico" href="detalhes.html">Detalhes</a>
+<a aria-current="page" class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="novo-agendamento" href="agendamento.html">Novo Agendamento</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="meus-agendamentos" href="meus-agendamentos.html">Meus Agendamentos</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="minha-conta" href="minha-conta.html">Minha Conta</a></nav>
+<div class="flex items-center gap-space-sm">
+<a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface hover:text-primary hover:bg-surface-container-high transition-all" data-path="login" href="login.html">Entrar</a>
+<a aria-current="page" class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md transition-all shadow-[0_0_20px_rgba(122,0,212,0.4)] hover:shadow-[0_0_24px_rgba(122,0,212,0.65)] hover:bg-primary-container/90 btn waves-effect cta-framework" data-path="novo-agendamento" href="agendamento.html">Agendar Serviço</a>
+<img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/40 ml-1 foto-adaptavel" decoding="async" loading="eager" sizes="2.5rem" src="assets/img/logo-large.webp" srcset="assets/img/logo-small.webp 8w, assets/img/logo-large.webp 15w"/></div>
+
+<a aria-label="Abrir menu" class="sidenav-trigger menu-trigger" data-target="menu-mobile" href="#menu-mobile">☰</a></div>
+</header>
+
+<main class="pt-20 flex-grow w-full">
+<section class="py-8 md:py-12" id="view-agendamento">
+<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="mb-8">
+<span class="text-xs font-bold text-[#A855F7] uppercase tracking-wider">Agendamento de Precisão</span>
+<h2 class="text-2xl sm:text-3xl font-heading font-black text-white mt-1">Configurar Agendamento do Seu Veículo</h2>
+<p class="text-sm text-gray-400">Desconto fidelidade de 10% aplicado automaticamente no cálculo final.</p>
+
+</div>
+
+<!-- Scheduling Layout: Desktop 2 Columns | Mobile / Tablet 1 Column -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Area: Inputs & Service Configuration -->
+<div class="lg:col-span-7 space-y-6">
+<div class="bg-[#111118] border border-[#222230] rounded-2xl p-6 space-y-5">
+<h3 class="text-lg font-heading font-bold text-white flex items-center gap-2">
+<svg aria-hidden="true" class="lucide lucide-wrench w-5 h-5 text-[#7A00D4]" data-lucide="wrench" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>
+                  1. Seleção do Procedimento
+                </h3>
+<!-- Service Selector -->
+<div>
+<label class="block text-xs font-semibold text-gray-300 uppercase mb-2">Serviço Desejado</label>
+<select class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#7A00D4] text-sm" id="schedule-service-select">
+<option data-price="450" value="Polimento Técnico">Polimento Técnico (R$ 450,00)</option>
+<option data-price="120" value="Lavagem Detalhada">Lavagem Detalhada (R$ 120,00)</option>
+<option data-price="180" value="Higienização Interna">Higienização Interna (R$ 180,00)</option>
+<option data-price="150" value="Cristalização de Vidros">Cristalização de Vidros (R$ 150,00)</option>
+<option data-price="180" value="Restauração de Faróis">Restauração de Faróis (R$ 180,00)</option>
+<option data-price="250" value="Descontaminação de Pintura">Descontaminação de Pintura (R$ 250,00)</option>
+</select>
+</div>
+
+<!-- Date Picker -->
+<div>
+<label class="block text-xs font-semibold text-gray-300 uppercase mb-2">Data do Atendimento</label>
+<input class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#7A00D4] text-sm" id="schedule-date-input" type="date" value="2026-10-10"/>
+</div>
+
+<!-- Time Slots Grid -->
+<div>
+<label class="block text-xs font-semibold text-gray-300 uppercase mb-2">Horário Disponível</label>
+<div class="grid grid-cols-3 sm:grid-cols-4 gap-2.5">
+<button class="time-slot-btn py-2 px-3 rounded-lg border border-[#7A00D4] bg-[#7A00D4]/20 text-[#A855F7] font-semibold text-xs text-center" type="button">09:00</button>
+<button class="time-slot-btn py-2 px-3 rounded-lg border border-[#252536] bg-[#161622] text-gray-300 font-medium text-xs text-center hover:border-[#7A00D4]" type="button">11:00</button>
+<button class="time-slot-btn py-2 px-3 rounded-lg border border-[#252536] bg-[#161622] text-gray-300 font-medium text-xs text-center hover:border-[#7A00D4]" type="button">14:00</button>
+<button class="time-slot-btn py-2 px-3 rounded-lg border border-[#252536] bg-[#161622] text-gray-300 font-medium text-xs text-center hover:border-[#7A00D4]" type="button">16:30</button>
+</div>
+
+</div>
+
+<!-- Vehicle Info Input -->
+<div>
+<label class="block text-xs font-semibold text-gray-300 uppercase mb-2">Modelo do Veículo &amp; Placa (Opcional)</label>
+<input class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#7A00D4] text-sm" id="schedule-car-input" placeholder="Ex: Porsche 718 Cayman - ABC-1234" type="text" value="Porsche 718 Cayman"/>
+</div>
+
+</div>
+
+</div>
+
+<!-- Right Area: Financial Summary & Confirmation -->
+<div class="lg:col-span-5">
+<div class="sticky top-28 bg-[#111118] border-2 border-[#7A00D4]/70 rounded-2xl p-6 shadow-2xl space-y-6">
+<div class="flex items-center justify-between border-b border-[#1F1F2C] pb-4">
+<div>
+<h3 class="text-lg font-heading font-black text-white">Resumo Financeiro</h3>
+<p class="text-xs text-gray-400">Cálculo transparente em tempo real</p>
+
+</div>
+
+<span class="text-xs font-bold bg-[#FFD21C] text-black px-2.5 py-1 rounded-md">AUTOMÁTICO</span>
+</div>
+
+<!-- Summary Details -->
+<div class="space-y-3.5 text-sm">
+<div class="flex justify-between items-center text-gray-300">
+<span class="">Serviço Selecionado:</span>
+<span class="font-semibold text-white" id="summary-service-name">Polimento Técnico</span>
+</div>
+
+<div class="flex justify-between items-center text-gray-300">
+<span class="">Data:</span>
+<span class="font-semibold text-white" id="summary-date-display">10/10/2026 às 09:00</span>
+</div>
+
+<div class="flex justify-between items-center text-gray-300 pt-2 border-t border-[#1C1C28]">
+<span class="">Valor Bruto (Tabela):</span>
+<span class="font-semibold text-gray-200" id="summary-gross-price">R$ 450,00</span>
+</div>
+
+<!-- 10% Discount Highlight Pill -->
+<div class="p-3 bg-[#FFD21C]/10 border border-[#FFD21C]/30 rounded-xl flex items-center justify-between text-[#FFD21C]">
+<div class="flex items-center gap-2">
+<svg aria-hidden="true" class="lucide lucide-badge-percent w-4 h-4" data-lucide="badge-percent" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path><path d="m15 9-6 6"></path><path d="M9 9h.01"></path><path d="M15 15h.01"></path></svg>
+<span class="font-bold text-xs uppercase">Desconto Fidelidade (10%):</span>
+</div>
+
+<span class="font-black text-sm" id="summary-discount-amount">- R$ 45,00</span>
+</div>
+
+<!-- Final Amount Callout -->
+<div class="pt-3 border-t border-[#232333] flex items-baseline justify-between">
+<div>
+<p class="text-xs text-gray-400">Total a Pagar:</p>
+
+<p class="text-[11px] text-emerald-400">Economia imediata de 10%</p>
+
+</div>
+
+<div class="text-right">
+<span class="text-3xl font-heading font-black text-[#FFD21C]" id="summary-final-price">R$ 405,00</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- Submit Button -->
+<a class="w-full purple-gradient text-white py-4 rounded-xl font-heading font-black text-base hover:opacity-95 shadow-xl shadow-[#7A00D4]/30 flex items-center justify-center gap-2 transition-all" href="confirmacao.html">
+<svg aria-hidden="true" class="lucide lucide-check w-5 h-5" data-lucide="check" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>
+<span class="">Confirmar Agendamento</span>
+</a>
+<p class="text-center text-[11px] text-gray-400 flex items-center justify-center gap-1">
+<svg aria-hidden="true" class="lucide lucide-shield-check w-3.5 h-3.5 text-emerald-400" data-lucide="shield-check" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg> Pagamento presencial ou Pix com garantia de estúdio
+                </p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+</main>
+
+<footer class="w-full bg-surface-container-lowest text-on-surface-variant mt-space-xl">
+<div class="max-w-[1320px] mx-auto px-gutter py-space-xl grid grid-cols-1 md:grid-cols-4 gap-space-lg">
+<div class="space-y-space-md md:col-span-1">
+<div class="flex items-center gap-2">
+<img alt="Ultra Legacy Logo" class="w-8 h-8 rounded-full object-cover foto-adaptavel" decoding="async" loading="eager" sizes="2.5rem" src="assets/img/logo-large.webp" srcset="assets/img/logo-small.webp 8w, assets/img/logo-large.webp 15w"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface">Ultra Legacy</span></div>
+
+<p class="font-body-sm text-body-sm text-on-surface-variant">Estética automotiva de alto padrão, vitrificação cerâmica e proteção veicular de alta performance.</p>
+
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary/10 shadow-[0_0_12px_rgba(255,210,28,0.2)]"><span class="material-symbols-outlined text-secondary text-sm">verified</span><span class="font-label-sm text-label-sm text-secondary uppercase">Fidelidade VIP Ativa</span></div>
+</div>
+
+<div class="space-y-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wider">Navegação</span>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="inicio" href="index.html">Início</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Catálogo de Serviços</a></li>
+
+<li class="list-none">
+<a aria-current="page" class="hover:text-primary transition-colors" data-path="novo-agendamento" href="agendamento.html">Novo Agendamento</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="meus-agendamentos" href="meus-agendamentos.html">Meus Agendamentos</a></li>
+</ul>
+</div>
+
+<div class="space-y-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wider">Serviços Premium</span>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Polimento Técnico &amp; Correção</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Vitrificação 9H Graphene</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">PPF Ultra Protection</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Higienização Detalhada</a></li>
+</ul>
+</div>
+
+<div class="space-y-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wider">Atendimento &amp; Conexão</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">São Paulo - SP • Atendimento Exclusivo com Hora Marcada</p>
+
+<div class="flex items-center gap-space-sm pt-2">
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">call</span></a>
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">mail</span></a>
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">location_on</span></a>
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">share</span></a></div>
+</div>
+</div>
+
+<div class="bg-surface-container-lowest/80 py-4">
+<div class="max-w-[1320px] mx-auto px-gutter flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm">
+<p>© 2026 Ultra Legacy Estética Automotiva. Todos os direitos reservados.</p>
+
+<div class="flex items-center gap-space-md">
+<a class="hover:text-primary transition-colors modal-trigger" href="#modal-info">Termos de Serviço</a>
+<a class="hover:text-primary transition-colors modal-trigger" href="#modal-info">Privacidade</a>
+<a class="hover:text-primary transition-colors modal-trigger" href="#modal-info">Garantia Cerâmica</a></div>
+</div>
+</div>
+</footer>
+
+<ul aria-label="Menu móvel" class="sidenav menu-mobile" id="menu-mobile">
+<li class="menu-titulo">ULTRA LEGACY</li>
+
+<li>
+<a href="index.html">Início</a></li>
+
+<li>
+<a href="servicos.html">Catálogo de Serviços</a></li>
+
+<li>
+<a href="detalhes.html">Detalhes</a></li>
+
+<li>
+<a aria-current="page" href="agendamento.html">Novo Agendamento</a></li>
+
+<li>
+<a href="meus-agendamentos.html">Meus Agendamentos</a></li>
+
+<li>
+<a href="minha-conta.html">Minha Conta</a></li>
+
+<li>
+<a href="login.html">Entrar</a></li>
+
+<li>
+<a href="cadastro.html">Cadastro</a></li>
+
+<li>
+<a href="sobre.html">Sobre</a></li>
+
+<li>
+<a href="faq.html">FAQ</a></li>
+</ul>
+
+<div class="modal modal-ultra" id="modal-info">
+<div class="modal-content">
+<h2>Ultra Legacy</h2>
+<p>Esta é a interface da Entrega 2. A função estará disponível na Entrega 3.</p>
+</div>
+
+<div class="modal-footer">
+<button class="btn modal-close waves-effect" type="button">Fechar</button></div>
+</div>
+
+<script src="node_modules/materialize-css/dist/js/materialize.min.js"></script>
+<script src="assets/js/main.js"></script></body></html>

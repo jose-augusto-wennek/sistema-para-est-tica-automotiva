@@ -1,0 +1,67 @@
+@use 'tokens' as t;
+@use 'mixins' as m;
+
+:root {
+  --cor-primaria: #{t.$primary};
+  --cor-acao: #{t.$primary-container};
+  --cor-secundaria: #{t.$secondary};
+  --cor-fundo: #{t.$surface};
+  --cor-texto: #{t.$on-surface};
+  --fonte-corpo: #{t.$body-font};
+  --fonte-titulo: #{t.$heading-font};
+}
+html { color-scheme: dark; }
+body { margin: 0; min-width: 0; background-color: var(--cor-fundo); color: var(--cor-texto); font-family: var(--fonte-corpo); }
+.tela-fluxo { background-color: #08080a; font-family: 'Inter', sans-serif; }
+.tela-fluxo h1, .tela-fluxo h2, .tela-fluxo h3 { font-family: var(--fonte-titulo); }
+/* ID 03: CSS próprio, independente do grid Materialize. */
+.tela-stitch header > div { display: flex; align-items: center; justify-content: space-between; gap: m.espaco(4); }
+header > div { display: flex; align-items: center; justify-content: space-between; gap: m.espaco(3); }
+header { background-color: rgba(19, 19, 22, .92); }
+header nav { flex: 0 1 auto; }
+header nav a { text-align: center; }
+header a[aria-current='page'] { color: var(--cor-primaria); }
+header .cta-framework { text-transform: none; letter-spacing: normal; height: auto; line-height: 1.25; padding: .625rem 1rem; background-color: var(--cor-acao); color: #fff; }
+header .cta-framework:hover { background-color: #851fdf; }
+header .menu-trigger { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; font-size: 1.5rem; color: var(--cor-primaria); width: 2.25rem; height: 2.25rem; }
+/* ID 08: título fluido. Base móvel e limite de desktop. */
+.tela-stitch main h1 { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.16; }
+/* ID 09: imagem preserva proporções e ocupa o quadro do protótipo. */
+.foto-adaptavel { max-width: 100%; object-fit: cover; }
+/* A linha e as larguras s12/m6/l4 são do Materialize; apenas os espaços são nossos. */
+.catalogo-grid { display: flex; flex-wrap: wrap; margin: 0 -.75rem; }
+.catalogo-grid .catalogo-col { padding: 0 .75rem; margin-bottom: 1.5rem; }
+.catalogo-grid .service-card { height: 100%; }
+.menu-mobile { @include m.painel(t.$surface, t.$on-surface); padding: m.espaco(4); }
+.menu-mobile .menu-titulo { font-weight: 800; color: var(--cor-secundaria); padding: m.espaco(4); font-family: var(--fonte-titulo); }
+.menu-mobile li > a { color: var(--cor-texto); line-height: 3rem; display: block; padding: 0 .75rem; }
+.menu-mobile li > a:hover { background: t.$surface-high; }
+.modal-ultra { @include m.painel(t.$surface-high, t.$on-surface); border-radius: .75rem; max-width: 30rem; }
+.modal-ultra .modal-content { padding: m.espaco(6); }
+.modal-ultra .modal-footer { padding: m.espaco(3); background-color: t.$surface; }
+.modal-ultra h2 { font-family: var(--fonte-titulo); font-weight: 700; font-size: 1.5rem; margin-bottom: 1rem; }
+.modal-ultra .btn { background: var(--cor-acao); color: white; }
+.modal-cancelar .modal-content a { display: block; text-align: center; }
+/* Ícones do Stitch; fonte carregada pela página, não pelo framework. */
+.material-symbols-outlined { font-family: 'Material Symbols Outlined'; font-weight: normal; font-style: normal; line-height: 1; display: inline-block; white-space: nowrap; font-feature-settings: 'liga'; -webkit-font-smoothing: antialiased; }
+form a.modal-trigger { display: block; text-align: center; }
+.purple-gradient { background: linear-gradient(135deg, #7a00d4 0%, #5b00a8 100%); }
+.purple-border-glow { box-shadow: 0 0 25px -5px rgba(122,0,212,.35); }
+.gold-badge-glow { box-shadow: 0 0 15px -3px rgba(255,210,28,.3); }
+@media (min-width: 1024px) { header .menu-trigger { display: none; } }
+@media (max-width: 1023px) { header > div { padding-inline: 1rem; } }
+@media (max-width: 600px) {
+  header > div { gap: .35rem; }
+  header > div > div:first-child { min-width: 0; }
+  header > div > div:first-child a { gap: .35rem; }
+  header > div > div:first-child a span:first-child { font-size: .9rem; }
+  header > div > div:first-child a span:last-child { font-size: .5rem; letter-spacing: .03em; }
+  header .cta-framework { font-size: .65rem; padding: .5rem .65rem; }
+  header img[alt='Profile'] { display: none; }
+}
+
+/* Ajustes para manter conteúdo legível em telas estreitas. */
+.material-symbols-outlined { width: 1em; max-width: 1em; flex-shrink: 0; overflow: hidden; }
+main .grid > * { min-width: 0; }
+main .grid > .flex > div { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 600px) { main { overflow-x: clip; } }

@@ -1,0 +1,12 @@
+# Verificações e limitações
+
+- Exportação original: 3 telas individuais e 23 seções no protótipo navegável (3 seções duplicam as telas individuais; autenticação foi separada em cadastro e login). São 24 páginas do produto, mais um índice auxiliar.
+- Conferência estática: links internos locais e arquivos de imagem presentes; não há eventos JavaScript inline; apenas inicialização de componentes do framework em `assets/js/main.js`.
+- O CSS Tailwind foi compilado com a versão 4.1.10 instalada no ambiente. O CSS próprio incluído corresponde ao Sass; `npm run css:build` executa a compilação real do Sass no computador do aluno.
+- Cinco páginas (início, catálogo, detalhes, agendamento e login) foram renderizadas em Chromium a 1440 e 390px, com HTML/CSS/imagens carregados em memória. Não apresentaram rolagem horizontal nem imagens locais quebradas após ajustes. Esse teste não utilizou o Materialize instalado, as fontes externas nem os scripts, portanto não comprova interação do menu e do modal.
+- O ambiente não acessa o registro NPM; `npm install` e o script que seleciona CSS real do Materialize precisam ser testados no computador do aluno. Até lá `materialize-selecionado.css` é uma prévia do grid, claramente identificada. Não marque IDs 02/04/15 sem testar a dependência real. `package-lock.json` será gerado pelo NPM na instalação; faça commit dele.
+- Fotos originais não foram incluídas como arquivos no ZIP Stitch. Recortes do print são provisórios; o banner usa a foto do protótipo completo. Rode `npm run imagens:originais` para tentar recuperá-las e verificar fidelidade. Fontes e ícones externos dependem de internet.
+- O protótipo completo e as telas individuais possuem variações de estilo; as telas individuais prevalecem e o cabeçalho e rodapé delas foram reaproveitados. Não é possível garantir correspondência pixel a pixel; confirme no navegador com o Stitch lado a lado.
+- Botões de ações não implementadas (filtros, autenticação, contatos e regras de negócio) permanecem como casca ou levam a um aviso da Entrega 2. Os links entre telas representam estados visuais, não autenticação ou reservas reais. O filtro de serviços é visual, conforme escopo da entrega.
+- Não foi possível comparar com o documento técnico original do repositório nem fazer commits/push ou criar tag. A documentação existente deve ser preservada e o Design System comparado antes de entregar.
+- O prazo indicado no enunciado é 08/11 às 23:59. A data atual é posterior a 08/11/2026; confirme a situação da entrega com o professor antes de criar/mudar a tag.

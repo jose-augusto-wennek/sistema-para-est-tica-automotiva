@@ -1,0 +1,10 @@
+// Um passo de espaçamento equivale a 0,25rem.
+@function espaco($n) {
+  @return $n * .25rem;
+}
+// Reutilizado no menu e no modal: mesma superfície, texto e contorno.
+@mixin painel($fundo, $texto) {
+  background-color: $fundo;
+  color: $texto;
+  border: 1px solid #4d4354;
+}

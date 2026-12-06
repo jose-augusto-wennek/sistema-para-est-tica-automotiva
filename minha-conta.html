@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Minha Conta | Ultra Legacy</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Montserrat:wght@300;400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/stitch.css" rel="stylesheet"/>
+<link href="assets/css/materialize-selecionado.css" rel="stylesheet"/>
+<link href="assets/css/main.css" rel="stylesheet"/></head><body class="min-h-screen bg-[#08080A] text-gray-100 flex flex-col antialiased tela-fluxo">
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.5)]">
+<div class="h-20 max-w-[1320px] mx-auto px-gutter flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<a class="flex items-center gap-3 transition-transform hover:opacity-90" data-path="inicio" href="index.html">
+<div class="p-1 rounded-full bg-surface-container-high">
+<img alt="Ultra Legacy Logo" class="w-8 h-8 rounded-full object-cover foto-adaptavel" decoding="async" loading="eager" sizes="2.5rem" src="assets/img/logo-large.webp" srcset="assets/img/logo-small.webp 8w, assets/img/logo-large.webp 15w"/></div>
+
+<div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface leading-none">Ultra Legacy</span><span class="font-label-sm text-label-sm tracking-widest text-primary uppercase">Estética Automotiva</span></div>
+</a>
+<div class="hidden xl:flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary/10 shadow-[0_0_12px_rgba(255,210,28,0.2)]"><span class="material-symbols-outlined text-secondary text-sm">grade</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">10% OFF Automático</span></div>
+</div>
+<nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-1 p-1 bg-surface-container-lowest/60 rounded-xl" data-active-classes="text-primary font-bold bg-surface-container-high rounded-lg">
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="inicio" href="index.html">Início</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="catalogo-de-servicos" href="servicos.html">Catálogo de Serviços</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="detalhes-do-servico" href="detalhes.html">Detalhes</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="novo-agendamento" href="agendamento.html">Novo Agendamento</a>
+<a class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="meus-agendamentos" href="meus-agendamentos.html">Meus Agendamentos</a>
+<a aria-current="page" class="px-3 py-2 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors rounded-lg" data-path="minha-conta" href="minha-conta.html">Minha Conta</a></nav>
+<div class="flex items-center gap-space-sm">
+<a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface hover:text-primary hover:bg-surface-container-high transition-all" data-path="login" href="login.html">Entrar</a>
+<a class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md transition-all shadow-[0_0_20px_rgba(122,0,212,0.4)] hover:shadow-[0_0_24px_rgba(122,0,212,0.65)] hover:bg-primary-container/90 btn waves-effect cta-framework" data-path="novo-agendamento" href="agendamento.html">Agendar Serviço</a>
+<img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/40 ml-1 foto-adaptavel" decoding="async" loading="eager" sizes="2.5rem" src="assets/img/logo-large.webp" srcset="assets/img/logo-small.webp 8w, assets/img/logo-large.webp 15w"/></div>
+
+<a aria-label="Abrir menu" class="sidenav-trigger menu-trigger" data-target="menu-mobile" href="#menu-mobile">☰</a></div>
+</header>
+
+<main class="pt-20 flex-grow w-full">
+<section class="py-8 md:py-16" id="view-minha-conta">
+<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#1E1E2C] pb-6">
+<div><span class="text-xs font-bold text-[#A855F7] uppercase tracking-wider">Configurações de Conta</span>
+<h2 class="text-2xl sm:text-3xl font-heading font-black text-white mt-1">Minha Conta</h2>
+<p class="text-xs sm:text-sm text-gray-400 mt-1">Gerenciamento de dados cadastrais e segurança</p>
+</div>
+
+<div class="flex items-center gap-3">
+<a class="purple-gradient text-white px-5 py-2.5 rounded-xl font-heading font-bold text-xs flex items-center gap-2 hover:opacity-95 shadow-md" href="agendamento.html"><svg aria-hidden="true" class="lucide lucide-calendar-plus w-4 h-4" data-lucide="calendar-plus" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16 18h6"></path><path d="M16 2v3"></path><path d="M19 15v6"></path><path d="M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3"></path><path d="M3 9h18"></path><path d="M8 2v3"></path></svg> Novo Agendamento</a>
+<a class="px-4 py-2.5 rounded-xl bg-[#1C1C28] hover:bg-[#252536] text-xs font-semibold text-gray-300" href="meus-agendamentos.html">Meus Agendamentos</a></div>
+</div>
+
+<div class="bg-[#111118] border border-[#262638] rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-2xl relative overflow-hidden">
+<div class="flex items-center gap-5">
+<div class="w-20 h-20 rounded-2xl bg-gradient-to-tr from-[#7A00D4] to-[#A855F7] p-0.5 flex-shrink-0 shadow-lg shadow-[#7A00D4]/30">
+<div class="w-full h-full bg-[#111118] rounded-[14px] flex items-center justify-center font-heading font-black text-2xl text-white">JS</div>
+</div>
+
+<div>
+<div class="flex flex-wrap items-center gap-2.5">
+<h3 class="text-xl sm:text-2xl font-heading font-black text-white">José da Silva de Albuquerque</h3><span class="bg-[#FFD21C]/20 border border-[#FFD21C]/40 text-[#FFD21C] text-[11px] font-bold px-2.5 py-0.5 rounded-full flex items-center gap-1"><svg aria-hidden="true" class="lucide lucide-award w-3 h-3" data-lucide="award" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="6"></circle><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path></svg> Membro VIP Ultra Legacy</span></div>
+
+<p class="text-xs text-gray-400 mt-1.5 flex items-center gap-2"><span class="text-emerald-400 font-medium">● Conta Verificada</span><span class="">•</span><span class="">10% OFF Vitalício Automático</span></p>
+</div>
+</div>
+
+<div class="flex flex-wrap gap-2.5 w-full md:w-auto">
+<a class="flex-1 md:flex-none px-4 py-2.5 rounded-xl bg-[#20202E] hover:bg-[#28283C] text-xs font-semibold text-white transition-colors" href="editar-perfil.html">Editar dados</a>
+<a class="flex-1 md:flex-none px-4 py-2.5 rounded-xl bg-[#20202E] hover:bg-[#28283C] text-xs font-semibold text-white transition-colors" href="alterar-senha.html">Alterar senha</a>
+<a class="px-3 py-2.5 rounded-xl bg-red-950/60 hover:bg-red-900/60 text-xs font-semibold text-red-400 border border-red-800 transition-colors flex items-center gap-1" href="login.html"><svg aria-hidden="true" class="lucide lucide-log-out w-3.5 h-3.5" data-lucide="log-out" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m16 17 5-5-5-5"></path><path d="M21 12H9"></path><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path></svg> Sair da conta</a></div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-[#111118] border border-[#232336] rounded-2xl p-6 space-y-4">
+<div class="flex items-center justify-between border-b border-[#1E1E2C] pb-3">
+<h4 class="text-sm font-heading font-bold text-white uppercase tracking-wider flex items-center gap-2"><svg aria-hidden="true" class="lucide lucide-user w-4 h-4 text-[#7A00D4]" data-lucide="user" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg> Dados Pessoais Cadastrados</h4>
+<a class="text-xs text-[#A855F7] hover:underline font-semibold" href="editar-perfil.html">Atualizar</a></div>
+
+<div class="space-y-3.5 text-xs">
+<div class="flex justify-between items-center py-1 border-b border-[#181824]"><span class="text-gray-400">Nome Completo:</span><span class="font-semibold text-white">José da Silva de Albuquerque</span></div>
+
+<div class="flex justify-between items-center py-1 border-b border-[#181824]"><span class="text-gray-400">CPF Mascarado:</span><span class="font-mono font-semibold text-gray-200">***.458.918-**</span></div>
+
+<div class="flex justify-between items-center py-1 border-b border-[#181824]"><span class="text-gray-400">Telefone (WhatsApp):</span><span class="font-semibold text-white">(11) 98765-4321</span></div>
+
+<div class="flex justify-between items-center py-1"><span class="text-gray-400">E-mail Cadastrado:</span><span class="font-semibold text-white">jose.silva@exemplo.com.br</span></div>
+</div>
+</div>
+
+<div class="bg-[#111118] border border-[#232336] rounded-2xl p-6 space-y-4">
+<div class="flex items-center justify-between border-b border-[#1E1E2C] pb-3">
+<h4 class="text-sm font-heading font-bold text-white uppercase tracking-wider flex items-center gap-2"><svg aria-hidden="true" class="lucide lucide-shield-check w-4 h-4 text-emerald-400" data-lucide="shield-check" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg> Segurança &amp; Credenciais</h4>
+<a class="text-xs text-[#A855F7] hover:underline font-semibold" href="alterar-senha.html">Trocar Senha</a></div>
+
+<div class="space-y-3.5 text-xs">
+<div class="flex justify-between items-center py-1 border-b border-[#181824]"><span class="text-gray-400">Senha de Acesso:</span><span class="font-mono font-bold text-white tracking-widest">••••••••••••</span></div>
+
+<div class="flex justify-between items-center py-1 border-b border-[#181824]"><span class="text-gray-400">Autenticação em 2 Etapas:</span><span class="text-emerald-400 font-semibold">Ativada via SMS</span></div>
+
+<div class="flex justify-between items-center py-1 border-b border-[#181824]"><span class="text-gray-400">Último Acesso:</span><span class="text-gray-300">Hoje, às 14:32 (São Paulo, SP)</span></div>
+
+<div class="flex justify-between items-center py-1"><span class="text-gray-400">Sessões Ativas:</span><span class="text-white font-semibold">1 Dispositivo Conectado</span></div>
+</div>
+</div>
+</div>
+
+<div class="bg-[#171722] rounded-2xl border border-[#28283C] p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3.5">
+<div class="w-10 h-10 rounded-xl bg-[#FFD21C]/20 border border-[#FFD21C]/40 flex items-center justify-center text-[#FFD21C]"><svg aria-hidden="true" class="lucide lucide-badge-percent w-5 h-5" data-lucide="badge-percent" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path><path d="m15 9-6 6"></path><path d="M9 9h.01"></path><path d="M15 15h.01"></path></svg></div>
+
+<div>
+<p class="text-xs text-[#FFD21C] font-bold uppercase tracking-wider">Regra de Ouro Permanente</p>
+
+<p class="text-sm font-heading font-bold text-white">Você economizou R$ 290,00 com seu desconto automático de 10%</p>
+</div>
+</div>
+
+<a class="purple-gradient text-white px-5 py-2.5 rounded-xl font-heading font-bold text-xs whitespace-nowrap shadow-md" href="agendamento.html">Agendar com 10% OFF</a></div>
+</div>
+</section>
+</main>
+
+<footer class="w-full bg-surface-container-lowest text-on-surface-variant mt-space-xl">
+<div class="max-w-[1320px] mx-auto px-gutter py-space-xl grid grid-cols-1 md:grid-cols-4 gap-space-lg">
+<div class="space-y-space-md md:col-span-1">
+<div class="flex items-center gap-2">
+<img alt="Ultra Legacy Logo" class="w-8 h-8 rounded-full object-cover foto-adaptavel" decoding="async" loading="eager" sizes="2.5rem" src="assets/img/logo-large.webp" srcset="assets/img/logo-small.webp 8w, assets/img/logo-large.webp 15w"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface">Ultra Legacy</span></div>
+
+<p class="font-body-sm text-body-sm text-on-surface-variant">Estética automotiva de alto padrão, vitrificação cerâmica e proteção veicular de alta performance.</p>
+
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary/10 shadow-[0_0_12px_rgba(255,210,28,0.2)]"><span class="material-symbols-outlined text-secondary text-sm">verified</span><span class="font-label-sm text-label-sm text-secondary uppercase">Fidelidade VIP Ativa</span></div>
+</div>
+
+<div class="space-y-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wider">Navegação</span>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="inicio" href="index.html">Início</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Catálogo de Serviços</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="novo-agendamento" href="agendamento.html">Novo Agendamento</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="meus-agendamentos" href="meus-agendamentos.html">Meus Agendamentos</a></li>
+</ul>
+</div>
+
+<div class="space-y-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wider">Serviços Premium</span>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Polimento Técnico &amp; Correção</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Vitrificação 9H Graphene</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">PPF Ultra Protection</a></li>
+
+<li class="list-none">
+<a class="hover:text-primary transition-colors" data-path="catalogo-de-servicos" href="servicos.html">Higienização Detalhada</a></li>
+</ul>
+</div>
+
+<div class="space-y-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wider">Atendimento &amp; Conexão</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">São Paulo - SP • Atendimento Exclusivo com Hora Marcada</p>
+
+<div class="flex items-center gap-space-sm pt-2">
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">call</span></a>
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">mail</span></a>
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">location_on</span></a>
+<a class="p-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors modal-trigger" href="#modal-info"><span class="material-symbols-outlined text-base">share</span></a></div>
+</div>
+</div>
+
+<div class="bg-surface-container-lowest/80 py-4">
+<div class="max-w-[1320px] mx-auto px-gutter flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm">
+<p>© 2026 Ultra Legacy Estética Automotiva. Todos os direitos reservados.</p>
+
+<div class="flex items-center gap-space-md">
+<a class="hover:text-primary transition-colors modal-trigger" href="#modal-info">Termos de Serviço</a>
+<a class="hover:text-primary transition-colors modal-trigger" href="#modal-info">Privacidade</a>
+<a class="hover:text-primary transition-colors modal-trigger" href="#modal-info">Garantia Cerâmica</a></div>
+</div>
+</div>
+</footer>
+
+<ul aria-label="Menu móvel" class="sidenav menu-mobile" id="menu-mobile">
+<li class="menu-titulo">ULTRA LEGACY</li>
+
+<li>
+<a href="index.html">Início</a></li>
+
+<li>
+<a href="servicos.html">Catálogo de Serviços</a></li>
+
+<li>
+<a href="detalhes.html">Detalhes</a></li>
+
+<li>
+<a href="agendamento.html">Novo Agendamento</a></li>
+
+<li>
+<a href="meus-agendamentos.html">Meus Agendamentos</a></li>
+
+<li>
+<a aria-current="page" href="minha-conta.html">Minha Conta</a></li>
+
+<li>
+<a href="login.html">Entrar</a></li>
+
+<li>
+<a href="cadastro.html">Cadastro</a></li>
+
+<li>
+<a href="sobre.html">Sobre</a></li>
+
+<li>
+<a href="faq.html">FAQ</a></li>
+</ul>
+
+<div class="modal modal-ultra" id="modal-info">
+<div class="modal-content">
+<h2>Ultra Legacy</h2>
+<p>Esta é a interface da Entrega 2. A função estará disponível na Entrega 3.</p>
+</div>
+
+<div class="modal-footer">
+<button class="btn modal-close waves-effect" type="button">Fechar</button></div>
+</div>
+
+<script src="node_modules/materialize-css/dist/js/materialize.min.js"></script>
+<script src="assets/js/main.js"></script></body></html>
