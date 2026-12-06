@@ -13,6 +13,54 @@ O projeto apresenta páginas adaptáveis para dispositivos móveis e desktop, co
 
 As regras de negócio, validações e integração com a API Fake serão desenvolvidas nas próximas etapas.
 
+
+
+## 📌 Terceira Entrega — Aplicação Funcional (O Motor)
+
+Nesta etapa, foram implementadas as funcionalidades da aplicação Ultra Legacy, integrando a interface responsiva desenvolvida na segunda entrega com JavaScript e APIs.
+
+### Funcionalidades implementadas
+
+- Cadastro de clientes.
+- Validação de formulários com mensagens personalizadas.
+- Expressões regulares para CPF, telefone e CEP.
+- Máscaras de campos utilizando jQuery Mask Plugin.
+- Consulta de endereço através da API pública ViaCEP.
+- Identificação simulada de clientes.
+- Persistência de informações com LocalStorage e SessionStorage.
+- Agendamento de serviços.
+- Cálculo automático do desconto fidelidade de 10%.
+- Gravação e consulta de dados através do JSON Server.
+- Listagem dinâmica e responsiva dos agendamentos.
+- Tratamento de erros nas requisições às APIs.
+- Organização modular dos arquivos JavaScript.
+
+### Limitações
+
+O projeto possui finalidade acadêmica. A identificação de clientes é simulada e não constitui um sistema de autenticação seguro. Devem ser utilizados somente dados fictícios.
+
+
+
+## 📸 Funcionalidades da terceira entrega
+
+### Cadastro de clientes
+
+![Cadastro](docs/screenshots/cadastro.png)
+
+### Login
+
+![Login](docs/screenshots/login.png)
+
+### Agendamento de serviços
+
+![Agendamento](docs/screenshots/agendamento.png)
+
+### Meus agendamentos
+
+![Meus agendamentos](docs/screenshots/meus-agendamentos.png)
+
+
+
 ## 📚 Documentação do Projeto
 
 - [📄 Product Requirements Document (PRD)](docs/prd.md) - Visão geral, atores e histórias de usuário.
@@ -49,6 +97,13 @@ https://github.com/jose-augusto-wennek/sistema-para-est-tica-automotiva
 - **WebP** - Formato moderno de imagens.
 - **Node.js e NPM** - Gerenciamento de dependências.
 - **Git e GitHub** - Controle de versão.
+
+- **jQuery 3.7.1** - Manipulação do DOM, eventos e animações.
+- **jQuery Mask Plugin 1.14.16** - Máscaras de CPF, telefone e CEP.
+- **JSON Server 0.17.4** - Simulação de uma API REST.
+- **ViaCEP** - Consulta de endereços através de API pública.
+- **LocalStorage e SessionStorage** - Armazenamento de informações no navegador.
+- **Fetch API** - Requisições HTTP assíncronas.
 
 ## 📂 Estrutura do Projeto
 
@@ -141,6 +196,7 @@ A aplicação foi desenvolvida para se adaptar a diferentes tamanhos de tela, ut
 - [ ] ID 23 - Realiza requisições assíncronas para uma API fake para exibir dados na página.
 - [ ] ID 24 - Realiza requisições assíncronas para APIs públicas reais (OpenWeather, ViaCEP etc.), exibindo os dados e tratando erros.
 
+
 ## 🚀 Manual de execução
 
 ### Pré-requisitos
@@ -153,42 +209,45 @@ A aplicação foi desenvolvida para se adaptar a diferentes tamanhos de tela, ut
 
 ### 1. Clonar o repositório
 
-```bash
-git clone https://github.com/jose-augusto-wennek/sistema-para-est-tica-automotiva.git
-```
+    git clone https://github.com/jose-augusto-wennek/sistema-para-est-tica-automotiva.git
 
 ### 2. Acessar a pasta do projeto
 
-```bash
-cd sistema-para-est-tica-automotiva
-```
+    cd sistema-para-est-tica-automotiva
 
-### 3. Acessar a branch principal
+### 3. Instalar as dependências
 
-```bash
-git checkout main
-```
+    npm install
 
-### 4. Instalar as dependências
+### 4. Compilar os arquivos CSS
 
-```bash
-npm install
-```
+    npm run css:build
 
-### 5. Compilar os arquivos CSS
+### 5. Inicializar o JSON Server
 
-```bash
-npm run css:build
-```
+    npm run api
 
-A compilação também é executada automaticamente após a instalação das dependências.
+A API estará disponível em:
 
-### 6. Executar a aplicação
+- http://127.0.0.1:3000/clientes
+- http://127.0.0.1:3000/agendamentos
 
-- Abrir o projeto no Visual Studio Code.
-- Abrir o arquivo `index.html`.
-- Clicar com o botão direito sobre o arquivo.
-- Selecionar **Open with Live Server**.
+Mantenha o terminal do JSON Server aberto durante a utilização da aplicação.
+
+### 6. Executar o frontend
+
+- Abra o projeto no Visual Studio Code.
+- Clique com o botão direito sobre o arquivo index.html.
+- Selecione Open with Live Server.
+
+### 7. Site publicado
+
+https://jose-augusto-wennek.github.io/sistema-para-est-tica-automotiva/
+
+Para utilizar as funcionalidades de cadastro e agendamento no site publicado, o JSON Server deverá estar rodando localmente no computador.
+
+Caso a API esteja indisponível, a aplicação apresentará mensagens de erro.
+
 
 ## 📌 Versionamento
 

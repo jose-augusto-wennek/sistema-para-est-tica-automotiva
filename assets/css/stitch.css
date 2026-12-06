@@ -27,7 +27,6 @@
     --color-gray-400: oklch(70.7% 0.022 261.325);
     --color-gray-500: oklch(55.1% 0.027 264.364);
     --color-gray-600: oklch(44.6% 0.03 256.802);
-    --color-gray-700: oklch(37.3% 0.034 259.733);
     --color-black: #000;
     --color-white: #fff;
     --spacing: 0.25rem;
@@ -956,13 +955,6 @@
       margin-block-end: calc(var(--spacing-space-sm) * calc(1 - var(--tw-space-y-reverse)));
     }
   }
-  .space-x-2 {
-    :where(& > :not(:last-child)) {
-      --tw-space-x-reverse: 0;
-      margin-inline-start: calc(calc(var(--spacing) * 2) * var(--tw-space-x-reverse));
-      margin-inline-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-x-reverse)));
-    }
-  }
   .divide-y {
     :where(& > :not(:last-child)) {
       --tw-divide-y-reverse: 0;
@@ -1102,12 +1094,6 @@
   .border-\[\#FFD21C\]\/60 {
     border-color: color-mix(in oklab, #FFD21C 60%, transparent);
   }
-  .border-blue-500\/30 {
-    border-color: color-mix(in srgb, oklch(62.3% 0.214 259.815) 30%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      border-color: color-mix(in oklab, var(--color-blue-500) 30%, transparent);
-    }
-  }
   .border-emerald-500 {
     border-color: var(--color-emerald-500);
   }
@@ -1131,9 +1117,6 @@
   }
   .border-emerald-800 {
     border-color: var(--color-emerald-800);
-  }
-  .border-gray-700 {
-    border-color: var(--color-gray-700);
   }
   .border-red-500 {
     border-color: var(--color-red-500);
@@ -1164,9 +1147,6 @@
   }
   .bg-\[\#1C1C28\] {
     background-color: #1C1C28;
-  }
-  .bg-\[\#1E1E2C\] {
-    background-color: #1E1E2C;
   }
   .bg-\[\#7A00D4\] {
     background-color: #7A00D4;
@@ -1210,31 +1190,16 @@
   .bg-background {
     background-color: var(--color-background);
   }
-  .bg-blue-500\/15 {
-    background-color: color-mix(in srgb, oklch(62.3% 0.214 259.815) 15%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      background-color: color-mix(in oklab, var(--color-blue-500) 15%, transparent);
-    }
-  }
   .bg-blue-500\/20 {
     background-color: color-mix(in srgb, oklch(62.3% 0.214 259.815) 20%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
       background-color: color-mix(in oklab, var(--color-blue-500) 20%, transparent);
     }
   }
-  .bg-emerald-400 {
-    background-color: var(--color-emerald-400);
-  }
   .bg-emerald-500\/10 {
     background-color: color-mix(in srgb, oklch(69.6% 0.17 162.48) 10%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
       background-color: color-mix(in oklab, var(--color-emerald-500) 10%, transparent);
-    }
-  }
-  .bg-emerald-500\/15 {
-    background-color: color-mix(in srgb, oklch(69.6% 0.17 162.48) 15%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      background-color: color-mix(in oklab, var(--color-emerald-500) 15%, transparent);
     }
   }
   .bg-emerald-500\/20 {
@@ -1746,9 +1711,6 @@
   }
   .pt-space-xs {
     padding-top: var(--spacing-space-xs);
-  }
-  .pb-2 {
-    padding-bottom: calc(var(--spacing) * 2);
   }
   .pb-3 {
     padding-bottom: calc(var(--spacing) * 3);
@@ -2444,24 +2406,10 @@
       }
     }
   }
-  .hover\:bg-\[\#7A00D4\]\/30 {
-    &:hover {
-      @media (hover: hover) {
-        background-color: color-mix(in oklab, #7A00D4 30%, transparent);
-      }
-    }
-  }
   .hover\:bg-\[\#28283C\] {
     &:hover {
       @media (hover: hover) {
         background-color: #28283C;
-      }
-    }
-  }
-  .hover\:bg-\[\#161622\] {
-    &:hover {
-      @media (hover: hover) {
-        background-color: #161622;
       }
     }
   }
@@ -2634,12 +2582,6 @@
   .focus\:border-\[\#7A00D4\] {
     &:focus {
       border-color: #7A00D4;
-    }
-  }
-  .focus\:ring-0 {
-    &:focus {
-      --tw-ring-shadow: var(--tw-ring-inset,) 0 0 0 calc(0px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
-      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
     }
   }
   .focus\:outline-none {
@@ -3024,11 +2966,6 @@
   inherits: false;
   initial-value: 0;
 }
-@property --tw-space-x-reverse {
-  syntax: "*";
-  inherits: false;
-  initial-value: 0;
-}
 @property --tw-divide-y-reverse {
   syntax: "*";
   inherits: false;
@@ -3292,7 +3229,6 @@
       --tw-skew-x: initial;
       --tw-skew-y: initial;
       --tw-space-y-reverse: 0;
-      --tw-space-x-reverse: 0;
       --tw-divide-y-reverse: 0;
       --tw-border-style: solid;
       --tw-gradient-position: initial;

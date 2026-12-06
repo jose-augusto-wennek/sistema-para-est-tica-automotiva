@@ -60,40 +60,125 @@
 <span class="">Conta criada com sucesso! Agora você já pode acessar seu painel.</span>
 </div>
 
-<form action="#" class="space-y-4" method="get" novalidate="">
-<div>
-<label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Nome Completo</label>
-<input class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#7A00D4]" placeholder="Ex: Alexandre de Albuquerque" required="" type="text"/>
-</div>
 
-<div>
-<label class="block text-xs font-semibold text-gray-300 uppercase mb-1">CPF</label>
-<input class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#7A00D4]" placeholder="000.000.000-00" required="" type="text"/>
-</div>
+<form id="formCadastro" class="space-y-4">
 
-<div>
-<label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Telefone (WhatsApp)</label>
-<input class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#7A00D4]" placeholder="(11) 98765-4321" required="" type="tel"/>
-</div>
+    <div>
+        <label for="nome" class="block text-xs font-semibold text-gray-300 uppercase mb-1">Nome completo</label>
+        <input id="nome" name="nome" type="text"
+            class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white"
+            placeholder="Digite seu nome completo"
+            required minlength="3">
+    </div>
 
-<div>
-<label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Senha</label>
-<input class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#7A00D4]" placeholder="Mínimo 8 dígitos" required="" type="password"/>
-</div>
+    <div>
+        <label for="cpf" class="block text-xs font-semibold text-gray-300 uppercase mb-1">CPF</label>
+        <input id="cpf" name="cpf" type="text"
+            class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white"
+            placeholder="000.000.000-00" required>
+    </div>
 
-<div>
-<label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Confirmar Senha</label>
-<input class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#7A00D4]" placeholder="Repita sua senha" required="" type="password"/>
-</div>
+    <div>
+        <label for="telefone" class="block text-xs font-semibold text-gray-300 uppercase mb-1">Telefone</label>
+        <input id="telefone" name="telefone" type="tel"
+            class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white"
+            placeholder="(00) 00000-0000" required>
+    </div>
 
-<a class="w-full purple-gradient text-white py-3.5 rounded-xl font-heading font-black text-sm hover:opacity-90 transition-all mt-2 modal-trigger" href="#modal-info">
-                Criar minha conta
-              </a>
-<p class="text-center text-xs text-gray-400 mt-4">
-                Já tenho uma conta — <a class="text-[#A855F7] font-semibold hover:underline" href="login.html">Entrar</a>
-</p>
+    <div>
+        <label for="cep" class="block text-xs font-semibold text-gray-300 uppercase mb-1">CEP</label>
+        <input id="cep" name="cep" type="text"
+            class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white"
+            placeholder="00000-000" required>
+
+        <p id="mensagemCep" class="text-xs mt-2" role="status"></p>
+    </div>
+
+    <div>
+        <label for="cidade" class="block text-xs font-semibold text-gray-300 uppercase mb-1">Cidade</label>
+        <input id="cidade" name="cidade" type="text"
+            class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white"
+            required>
+    </div>
+
+    <div>
+        <label for="bairro" class="block text-xs font-semibold text-gray-300 uppercase mb-1">Bairro</label>
+        <input id="bairro" name="bairro" type="text"
+            class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white"
+            required>
+    </div>
+
+    <div>
+        <label for="veiculo" class="block text-xs font-semibold text-gray-300 uppercase mb-1">Tipo de veículo</label>
+        <select id="veiculo" name="veiculo"
+            class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white"
+            required>
+            <option value="">Selecione</option>
+            <option value="Hatch">Hatch</option>
+            <option value="Sedan">Sedan</option>
+            <option value="SUV">SUV</option>
+            <option value="Picape">Picape</option>
+            <option value="Outro">Outro</option>
+        </select>
+    </div>
+
+    <fieldset>
+        <legend class="text-xs font-semibold text-gray-300 uppercase mb-2">
+            Preferência de contato
+        </legend>
+
+        <label class="block text-sm text-gray-300">
+            <input type="radio" name="contato" value="WhatsApp" required>
+            WhatsApp
+        </label>
+
+        <label class="block text-sm text-gray-300">
+            <input type="radio" name="contato" value="Ligação">
+            Ligação
+        </label>
+    </fieldset>
+
+    <div>
+        <label class="text-sm text-gray-300">
+            <input type="checkbox" id="promocoes" name="promocoes">
+            Desejo receber promoções e novidades.
+        </label>
+    </div>
+
+    <div>
+        <label for="senha" class="block text-xs font-semibold text-gray-300 uppercase mb-1">Senha de demonstração</label>
+        <input id="senha" type="password"
+            class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white"
+            placeholder="Mínimo 8 caracteres"
+            required minlength="8">
+    </div>
+
+    <div>
+        <label for="confirmarSenha" class="block text-xs font-semibold text-gray-300 uppercase mb-1">Confirmar senha</label>
+        <input id="confirmarSenha" type="password"
+            class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white"
+            placeholder="Repita sua senha"
+            required minlength="8">
+    </div>
+
+    <p class="text-xs text-gray-400">
+        Ambiente acadêmico. Utilize somente dados fictícios.
+    </p>
+
+    <p id="mensagemCadastro" class="text-sm mt-2" role="status"></p>
+
+    <button type="submit"
+        class="w-full purple-gradient text-white py-3.5 rounded-xl font-heading font-black text-sm">
+        Criar minha conta
+    </button>
+
+    <p class="text-center text-xs text-gray-400 mt-4">
+        Já tenho uma conta —
+        <a class="text-[#A855F7] font-semibold" href="login.html">Entrar</a>
+    </p>
 
 </form>
+
 
 </div>
 
@@ -214,4 +299,14 @@
 </div>
 
 <script src="assets/js/materialize.min.js"></script>
-<script src="assets/js/main.js"></script></body></html>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery-mask-plugin@1.14.16/dist/jquery.mask.min.js"></script>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/cadastro.js"></script>
+
+</body>
+</html>

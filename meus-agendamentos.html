@@ -50,101 +50,44 @@
             </a>
 </div>
 
-<!-- DESKTOP / TABLET: TABELA RESPONSIVA (Visível em telas >= 768px) -->
+
+<p id="mensagemHistorico" class="text-sm text-gray-400" role="status"></p>
+
+<!-- Listagem Desktop -->
 <div class="hidden md:block bg-[#111118] border border-[#222230] rounded-2xl overflow-hidden shadow-lg">
-<div class="overflow-x-auto">
-<table class="w-full text-left text-sm"><thead class="bg-[#171724] text-xs uppercase font-semibold text-gray-400 border-b border-[#232336]"><tr><th class="px-6 py-4">Data</th><th class="px-6 py-4">Serviço</th><th class="px-6 py-4">Valor Bruto</th><th class="px-6 py-4">Desconto (10%)</th><th class="px-6 py-4">Valor Final</th><th class="px-6 py-4">Status</th><th class="px-6 py-4 text-right">Ações</th></tr></thead><tbody class="divide-y divide-[#1E1E2C] text-gray-200"><tr class="hover:bg-[#161622] transition-colors"><td class="px-6 py-4 font-medium whitespace-nowrap">15/10/2026</td><td class="px-6 py-4 font-bold text-white">Polimento Técnico Espelhado</td><td class="px-6 py-4 text-gray-400 line-through">R$ 450,00</td><td class="px-6 py-4 text-[#FFD21C] font-semibold">- R$ 45,00</td><td class="px-6 py-4 font-heading font-black text-white">R$ 405,00</td><td class="px-6 py-4"><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Confirmado</span></td><td class="px-6 py-4 text-right space-x-2">
-<a class="px-2.5 py-1 rounded bg-[#1C1C28] hover:bg-[#28283C] text-xs text-white" href="editar-agendamento.html">Editar</a>
-<a class="px-2.5 py-1 rounded bg-red-950/60 hover:bg-red-900/60 text-xs text-red-400 border border-red-800 modal-trigger" href="#cancel-appointment-modal">Cancelar</a></td></tr><tr class="hover:bg-[#161622] transition-colors"><td class="px-6 py-4 font-medium whitespace-nowrap">05/10/2026</td><td class="px-6 py-4 font-bold text-white">Lavagem Detalhada Técnica</td><td class="px-6 py-4 text-gray-400 line-through">R$ 120,00</td><td class="px-6 py-4 text-[#FFD21C] font-semibold">- R$ 12,00</td><td class="px-6 py-4 font-heading font-black text-white">R$ 108,00</td><td class="px-6 py-4"><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-500/15 text-blue-400 border border-blue-500/30">Concluído</span></td><td class="px-6 py-4 text-right">
-<a class="px-2.5 py-1 rounded bg-[#7A00D4]/20 text-[#A855F7] text-xs font-semibold hover:bg-[#7A00D4]/30" href="agendamento.html">Repetir</a></td></tr><tr class="hover:bg-[#161622] transition-colors"><td class="px-6 py-4 font-medium whitespace-nowrap">12/09/2026</td><td class="px-6 py-4 font-bold text-white">Higienização Interna &amp; Oxi</td><td class="px-6 py-4 text-gray-400 line-through">R$ 180,00</td><td class="px-6 py-4 text-[#FFD21C] font-semibold">- R$ 18,00</td><td class="px-6 py-4 font-heading font-black text-white">R$ 162,00</td><td class="px-6 py-4"><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-500/15 text-blue-400 border border-blue-500/30">Concluído</span></td><td class="px-6 py-4 text-right">
-<a class="px-2.5 py-1 rounded bg-[#7A00D4]/20 text-[#A855F7] text-xs font-semibold hover:bg-[#7A00D4]/30" href="agendamento.html">Repetir</a></td></tr></tbody></table>
-</div>
+
+    <div class="overflow-x-auto">
+
+        <table class="w-full text-left text-sm">
+
+            <thead class="bg-[#171724] text-xs uppercase font-semibold text-gray-400">
+
+                <tr>
+                    <th class="px-6 py-4">Data</th>
+                    <th class="px-6 py-4">Serviço</th>
+                    <th class="px-6 py-4">Valor Bruto</th>
+                    <th class="px-6 py-4">Desconto (10%)</th>
+                    <th class="px-6 py-4">Valor Final</th>
+                    <th class="px-6 py-4">Status</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="listaAgendamentosDesktop"
+                class="divide-y divide-[#1E1E2C] text-gray-200">
+            </tbody>
+
+        </table>
+
+    </div>
 
 </div>
 
-<!-- SMARTPHONE: CARDS EMPILHADOS RESPONSIVOS (Visível em telas < 768px) -->
-<div class="block md:hidden space-y-4">
-<div class="bg-[#111118] border border-[#252536] rounded-xl p-4 space-y-3">
-<div class="flex items-center justify-between border-b border-[#1E1E2C] pb-2"><span class="text-xs text-gray-400 flex items-center gap-1"><svg aria-hidden="true" class="lucide lucide-calendar w-3.5 h-3.5 text-[#7A00D4]" data-lucide="calendar" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect height="18" rx="2" width="18" x="3" y="3"></rect><path d="M3 9h18"></path></svg> 15/10/2026 • 09:00</span><span class="px-2 py-0.5 rounded text-[11px] font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">Confirmado</span></div>
-
-<h4 class="font-heading font-bold text-base text-white">Polimento Técnico Espelhado</h4>
-<div class="grid grid-cols-3 gap-2 text-xs bg-[#171722] p-2.5 rounded-lg border border-[#232333]">
-<div>
-<p class="text-gray-500">Bruto</p>
-
-<p class="line-through text-gray-400">R$ 450,00</p>
+<!-- Listagem Mobile -->
+<div id="listaAgendamentosMobile"
+    class="block md:hidden space-y-4">
 </div>
 
-<div>
-<p class="text-[#FFD21C]">10% OFF</p>
-
-<p class="font-bold text-[#FFD21C]">- R$ 45,00</p>
-</div>
-
-<div>
-<p class="text-gray-400 font-semibold">Final</p>
-
-<p class="font-black text-white">R$ 405,00</p>
-</div>
-</div>
-
-<div class="flex gap-2 pt-1">
-<a class="flex-1 py-2 rounded-lg bg-[#1C1C28] hover:bg-[#28283C] text-xs text-white font-medium" href="editar-agendamento.html">Editar</a>
-<a class="flex-1 py-2 rounded-lg bg-red-950/60 hover:bg-red-900/60 text-xs text-red-400 border border-red-800 font-medium modal-trigger" href="#cancel-appointment-modal">Cancelar</a></div>
-</div>
-
-<div class="bg-[#111118] border border-[#252536] rounded-xl p-4 space-y-3">
-<div class="flex items-center justify-between border-b border-[#1E1E2C] pb-2"><span class="text-xs text-gray-400 flex items-center gap-1"><svg aria-hidden="true" class="lucide lucide-calendar w-3.5 h-3.5 text-[#7A00D4]" data-lucide="calendar" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect height="18" rx="2" width="18" x="3" y="3"></rect><path d="M3 9h18"></path></svg> 05/10/2026 • 11:00</span><span class="px-2 py-0.5 rounded text-[11px] font-bold bg-blue-500/20 text-blue-400 border border-blue-500/30">Concluído</span></div>
-
-<h4 class="font-heading font-bold text-base text-white">Lavagem Detalhada Técnica</h4>
-<div class="grid grid-cols-3 gap-2 text-xs bg-[#171722] p-2.5 rounded-lg border border-[#232333]">
-<div>
-<p class="text-gray-500">Bruto</p>
-
-<p class="line-through text-gray-400">R$ 120,00</p>
-</div>
-
-<div>
-<p class="text-[#FFD21C]">10% OFF</p>
-
-<p class="font-bold text-[#FFD21C]">- R$ 12,00</p>
-</div>
-
-<div>
-<p class="text-gray-400 font-semibold">Final</p>
-
-<p class="font-black text-white">R$ 108,00</p>
-</div>
-</div>
-
-<a class="w-full py-2 rounded-lg bg-[#7A00D4]/20 text-[#A855F7] text-xs font-semibold hover:bg-[#7A00D4]/30" href="agendamento.html">Repetir Agendamento</a></div>
-
-<div class="bg-[#111118] border border-[#252536] rounded-xl p-4 space-y-3">
-<div class="flex items-center justify-between border-b border-[#1E1E2C] pb-2"><span class="text-xs text-gray-400 flex items-center gap-1"><svg aria-hidden="true" class="lucide lucide-calendar w-3.5 h-3.5 text-[#7A00D4]" data-lucide="calendar" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect height="18" rx="2" width="18" x="3" y="3"></rect><path d="M3 9h18"></path></svg> 12/09/2026 • 14:00</span><span class="px-2 py-0.5 rounded text-[11px] font-bold bg-blue-500/20 text-blue-400 border border-blue-500/30">Concluído</span></div>
-
-<h4 class="font-heading font-bold text-base text-white">Higienização Interna &amp; Oxi</h4>
-<div class="grid grid-cols-3 gap-2 text-xs bg-[#171722] p-2.5 rounded-lg border border-[#232333]">
-<div>
-<p class="text-gray-500">Bruto</p>
-
-<p class="line-through text-gray-400">R$ 180,00</p>
-</div>
-
-<div>
-<p class="text-[#FFD21C]">10% OFF</p>
-
-<p class="font-bold text-[#FFD21C]">- R$ 18,00</p>
-</div>
-
-<div>
-<p class="text-gray-400 font-semibold">Final</p>
-
-<p class="font-black text-white">R$ 162,00</p>
-</div>
-</div>
-
-<a class="w-full py-2 rounded-lg bg-[#7A00D4]/20 text-[#A855F7] text-xs font-semibold hover:bg-[#7A00D4]/30" href="agendamento.html">Repetir Agendamento</a></div>
-</div>
 
 </div>
 
@@ -275,4 +218,12 @@
 </div>
 
 <script src="assets/js/materialize.min.js"></script>
-<script src="assets/js/main.js"></script></body></html>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/meus-agendamentos.js"></script>
+
+</body>
+</html>

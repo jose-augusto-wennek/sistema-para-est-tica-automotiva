@@ -6,15 +6,19 @@
   "scripts": {
     "postinstall": "npm run css:build",
     "css:build": "node scripts/build-tailwind.cjs && node scripts/build-materialize.cjs && sass --no-source-map assets/scss/main.scss assets/css/main.css",
-    "imagens:originais": "node scripts/restaurar-imagens.cjs"
+    "imagens:originais": "node scripts/restaurar-imagens.cjs",
+    "api": "json-server --watch db.json --port 3000 --host 127.0.0.1"
   },
   "dependencies": {
+    "jquery": "3.7.1",
+    "jquery-mask-plugin": "1.14.16",
     "materialize-css": "1.0.0"
   },
   "devDependencies": {
-    "tailwindcss": "4.1.10",
+    "json-server": "0.17.4",
     "postcss": "8.5.6",
     "sass": "1.89.2",
-    "sharp": "0.33.5"
+    "sharp": "0.33.5",
+    "tailwindcss": "4.1.10"
   }
 }

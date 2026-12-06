@@ -55,32 +55,48 @@
 
 </div>
 
-<form action="#" class="space-y-4" method="get" novalidate="">
-<div>
-<label class="block text-xs font-semibold text-gray-300 uppercase mb-1">CPF</label>
-<input class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#7A00D4]" placeholder="000.000.000-00" required="" type="text" value="123.456.789-00"/>
-</div>
 
-<div>
-<label class="block text-xs font-semibold text-gray-300 uppercase mb-1">Senha</label>
-<input class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#7A00D4]" placeholder="Digite sua senha" required="" type="password" value="••••••••"/>
-</div>
+<form id="formLogin" class="space-y-4">
 
-<div class="flex items-center justify-between text-xs">
-<label class="flex items-center gap-2 text-gray-400 cursor-pointer">
-<input checked="" class="rounded bg-[#1E1E2C] border-gray-700 text-[#7A00D4] focus:ring-0" type="checkbox"/> Lembrar-me
-                </label>
-<a class="text-[#A855F7] hover:underline modal-trigger" href="#modal-info">Esqueci a senha</a>
-</div>
+    <div>
+        <label for="cpfLogin" class="block text-xs font-semibold text-gray-300 uppercase mb-1">
+            CPF
+        </label>
 
-<a class="w-full purple-gradient text-white py-3.5 rounded-xl font-heading font-black text-sm hover:opacity-90 transition-all mt-2 modal-trigger" href="#modal-info">
-                Entrar
-              </a>
-<p class="text-center text-xs text-gray-400 mt-4">
-                Ainda não possui uma conta? <a class="text-[#A855F7] font-semibold hover:underline" href="cadastro.html">Cadastre-se</a>
-</p>
+        <input id="cpfLogin" type="text"
+            class="w-full bg-[#181824] border border-[#2B2B3E] rounded-xl px-4 py-3 text-sm text-white"
+            placeholder="000.000.000-00"
+            required>
+    </div>
+
+    <div>
+        <label class="flex items-center gap-2 text-gray-400 cursor-pointer">
+            <input type="checkbox" id="lembrarLogin">
+            Lembrar-me
+        </label>
+    </div>
+
+    <p class="text-xs text-gray-400">
+        Identificação simulada para fins acadêmicos.
+        Utilize somente dados fictícios.
+    </p>
+
+    <p id="mensagemLogin" class="text-sm" role="status"></p>
+
+    <button type="submit"
+        class="w-full purple-gradient text-white py-3.5 rounded-xl font-heading font-black text-sm">
+        Entrar
+    </button>
+
+    <p class="text-center text-xs text-gray-400 mt-4">
+        Ainda não possui uma conta?
+        <a class="text-[#A855F7] font-semibold" href="cadastro.html">
+            Cadastre-se
+        </a>
+    </p>
 
 </form>
+
 
 </div>
 
@@ -200,4 +216,14 @@
 </div>
 
 <script src="assets/js/materialize.min.js"></script>
-<script src="assets/js/main.js"></script></body></html>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery-mask-plugin@1.14.16/dist/jquery.mask.min.js"></script>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/login.js"></script>
+
+</body>
+</html>
